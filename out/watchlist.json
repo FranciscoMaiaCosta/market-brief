@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T06:41+00:00",
+ "generated_at": "2026-11-29T06:40+00:00",
  "reference": {
   "close": "2026-11-27",
-  "prev": "2026-11-26"
+  "prev": "2026-11-25"
  },
  "lines": [
   {
@@ -207,13 +207,13 @@
    "status": "ok",
    "reason": "",
    "used": "spread:PT10Y-PT/DE10Y-DE",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 44.47999999999999,
-   "change": -1.2000000000000455,
-   "level_fmt": "44 pb",
-   "change_fmt": "−1,2 pb",
-   "streak": -2
+   "close_date": "2026-11-26",
+   "prev_date": "2026-11-25",
+   "level": 45.680000000000035,
+   "change": -3.7399999999999807,
+   "level_fmt": "46 pb",
+   "change_fmt": "−3,7 pb",
+   "streak": -1
   },
   {
    "group": "Taxas",
@@ -222,13 +222,13 @@
    "status": "ok",
    "reason": "",
    "used": "spread:IT10Y-IT/DE10Y-DE",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 104.99000000000001,
-   "change": -2.7500000000000284,
-   "level_fmt": "105 pb",
-   "change_fmt": "−2,8 pb",
-   "streak": -2
+   "close_date": "2026-11-26",
+   "prev_date": "2026-11-25",
+   "level": 107.74000000000004,
+   "change": -5.609999999999985,
+   "level_fmt": "108 pb",
+   "change_fmt": "−5,6 pb",
+   "streak": -1
   },
   {
    "group": "Crédito",
@@ -274,13 +274,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:JPY=X",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 159.281005859375,
-   "change": 0.041459361870832545,
-   "level_fmt": "159,28",
-   "change_fmt": "+0,04%",
-   "streak": 1
+   "close_date": "2026-11-28",
+   "prev_date": "2026-11-27",
+   "level": 159.51499938964844,
+   "change": 0.14690611037453394,
+   "level_fmt": "159,51",
+   "change_fmt": "+0,15%",
+   "streak": 2
   },
   {
    "group": "Cambial",
@@ -351,11 +351,11 @@
    "used": "yahoo:BZ=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 95.44000244140625,
-   "change": 0.8772876288977383,
-   "level_fmt": "95,44",
-   "change_fmt": "+0,9%",
-   "streak": 3
+   "level": 90.83999633789062,
+   "change": -3.984784111763817,
+   "level_fmt": "90,84",
+   "change_fmt": "−4,0%",
+   "streak": -1
   },
   {
    "group": "Mat.-primas",
@@ -381,10 +381,10 @@
    "used": "yahoo:GC=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 3639.60009765625,
-   "change": 2.9356877480254395,
-   "level_fmt": "3 640",
-   "change_fmt": "+2,9%",
+   "level": 3668.5,
+   "change": 3.7530388975433038,
+   "level_fmt": "3 668",
+   "change_fmt": "+3,8%",
    "streak": 1
   },
   {
@@ -396,10 +396,10 @@
    "used": "yahoo:SI=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 43.16699981689453,
-   "change": 7.7773939459917285,
-   "level_fmt": "43,17",
-   "change_fmt": "+7,8%",
+   "level": 43.70199966430664,
+   "change": 9.113157134542371,
+   "level_fmt": "43,70",
+   "change_fmt": "+9,1%",
    "streak": 1
   },
   {
@@ -411,10 +411,10 @@
    "used": "yahoo:HG=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 5.517000198364258,
-   "change": 3.4599197017847416,
-   "level_fmt": "5,517",
-   "change_fmt": "+3,5%",
+   "level": 5.600500106811523,
+   "change": 5.025787657639058,
+   "level_fmt": "5,601",
+   "change_fmt": "+5,0%",
    "streak": 1
   },
   {
@@ -426,10 +426,10 @@
    "used": "yahoo:TTF=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 83.19599914550781,
-   "change": -4.704308205057439,
-   "level_fmt": "83,20",
-   "change_fmt": "−4,7%",
+   "level": 84.8499984741211,
+   "change": -2.8097578436524273,
+   "level_fmt": "84,85",
+   "change_fmt": "−2,8%",
    "streak": -2
   },
   {
@@ -663,11 +663,11 @@
    "unit": "px",
    "status": "ok",
    "reason": "",
-   "used": "cnbc:BCP-PT",
+   "used": "yahoo:BCP.LS",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-26",
-   "level": 1.066,
-   "change": 2.4507448342143245,
+   "level": 1.065999984741211,
+   "change": 2.4507389543518387,
    "level_fmt": "1,066",
    "change_fmt": "+2,5%",
    "streak": 2
