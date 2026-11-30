@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:40+00:00",
+ "generated_at": "2026-11-30T06:41+00:00",
  "reference": {
   "close": "2026-11-27",
   "prev": "2026-11-25"
@@ -87,13 +87,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:^N225",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 58711.109375,
-   "change": 2.1077685577608696,
-   "level_fmt": "58 711",
-   "change_fmt": "+2,1%",
-   "streak": 2
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 60040.62890625,
+   "change": 2.2645110020968584,
+   "level_fmt": "60 041",
+   "change_fmt": "+2,3%",
+   "streak": 3
   },
   {
    "group": "Ações",
@@ -117,13 +117,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:^KS11",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 4915.68017578125,
-   "change": 4.340078589982044,
-   "level_fmt": "4 916",
-   "change_fmt": "+4,3%",
-   "streak": 2
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 5155.02978515625,
+   "change": 4.869104596231377,
+   "level_fmt": "5 155",
+   "change_fmt": "+4,9%",
+   "streak": 3
   },
   {
    "group": "Ações",
@@ -207,13 +207,13 @@
    "status": "ok",
    "reason": "",
    "used": "spread:PT10Y-PT/DE10Y-DE",
-   "close_date": "2026-11-26",
-   "prev_date": "2026-11-25",
-   "level": 45.680000000000035,
-   "change": -3.7399999999999807,
-   "level_fmt": "46 pb",
-   "change_fmt": "−3,7 pb",
-   "streak": -1
+   "close_date": "2026-11-27",
+   "prev_date": "2026-11-26",
+   "level": 44.47999999999999,
+   "change": -1.2000000000000455,
+   "level_fmt": "44 pb",
+   "change_fmt": "−1,2 pb",
+   "streak": -2
   },
   {
    "group": "Taxas",
@@ -222,13 +222,13 @@
    "status": "ok",
    "reason": "",
    "used": "spread:IT10Y-IT/DE10Y-DE",
-   "close_date": "2026-11-26",
-   "prev_date": "2026-11-25",
-   "level": 107.74000000000004,
-   "change": -5.609999999999985,
-   "level_fmt": "108 pb",
-   "change_fmt": "−5,6 pb",
-   "streak": -1
+   "close_date": "2026-11-27",
+   "prev_date": "2026-11-26",
+   "level": 104.99000000000001,
+   "change": -2.7500000000000284,
+   "level_fmt": "105 pb",
+   "change_fmt": "−2,8 pb",
+   "streak": -2
   },
   {
    "group": "Crédito",
@@ -274,13 +274,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:JPY=X",
-   "close_date": "2026-11-28",
-   "prev_date": "2026-11-27",
-   "level": 159.51499938964844,
-   "change": 0.14690611037453394,
-   "level_fmt": "159,51",
-   "change_fmt": "+0,15%",
-   "streak": 2
+   "close_date": "2026-11-27",
+   "prev_date": "2026-11-26",
+   "level": 159.281005859375,
+   "change": 0.041459361870832545,
+   "level_fmt": "159,28",
+   "change_fmt": "+0,04%",
+   "streak": 1
   },
   {
    "group": "Cambial",
@@ -351,11 +351,11 @@
    "used": "yahoo:BZ=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 90.83999633789062,
-   "change": -3.984784111763817,
-   "level_fmt": "90,84",
-   "change_fmt": "−4,0%",
-   "streak": -1
+   "level": 95.44000244140625,
+   "change": 0.8772876288977383,
+   "level_fmt": "95,44",
+   "change_fmt": "+0,9%",
+   "streak": 3
   },
   {
    "group": "Mat.-primas",
@@ -381,10 +381,10 @@
    "used": "yahoo:GC=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 3668.5,
-   "change": 3.7530388975433038,
-   "level_fmt": "3 668",
-   "change_fmt": "+3,8%",
+   "level": 3639.60009765625,
+   "change": 2.9356877480254395,
+   "level_fmt": "3 640",
+   "change_fmt": "+2,9%",
    "streak": 1
   },
   {
@@ -396,10 +396,10 @@
    "used": "yahoo:SI=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 43.70199966430664,
-   "change": 9.113157134542371,
-   "level_fmt": "43,70",
-   "change_fmt": "+9,1%",
+   "level": 43.16699981689453,
+   "change": 7.7773939459917285,
+   "level_fmt": "43,17",
+   "change_fmt": "+7,8%",
    "streak": 1
   },
   {
@@ -411,10 +411,10 @@
    "used": "yahoo:HG=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 5.600500106811523,
-   "change": 5.025787657639058,
-   "level_fmt": "5,601",
-   "change_fmt": "+5,0%",
+   "level": 5.517000198364258,
+   "change": 3.4599197017847416,
+   "level_fmt": "5,517",
+   "change_fmt": "+3,5%",
    "streak": 1
   },
   {
@@ -426,10 +426,10 @@
    "used": "yahoo:TTF=F",
    "close_date": "2026-11-27",
    "prev_date": "2026-11-25",
-   "level": 84.8499984741211,
-   "change": -2.8097578436524273,
-   "level_fmt": "84,85",
-   "change_fmt": "−2,8%",
+   "level": 83.19599914550781,
+   "change": -4.704308205057439,
+   "level_fmt": "83,20",
+   "change_fmt": "−4,7%",
    "streak": -2
   },
   {
@@ -484,13 +484,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:000660.KS",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 1110000.0,
-   "change": 5.4131054131054235,
-   "level_fmt": "1 110 000",
-   "change_fmt": "+5,4%",
-   "streak": 2
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 1201000.0,
+   "change": 8.198198198198202,
+   "level_fmt": "1 201 000",
+   "change_fmt": "+8,2%",
+   "streak": 3
   },
   {
    "group": "Memória/semis",
@@ -499,13 +499,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:005930.KS",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 179100.0,
-   "change": 4.553415061295962,
-   "level_fmt": "179 100",
-   "change_fmt": "+4,6%",
-   "streak": 2
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 187800.0,
+   "change": 4.8576214405360085,
+   "level_fmt": "187 800",
+   "change_fmt": "+4,9%",
+   "streak": 3
   },
   {
    "group": "Memória/semis",
@@ -514,13 +514,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:285A.T",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 8450.0,
-   "change": 8.863694923988664,
-   "level_fmt": "8 450",
-   "change_fmt": "+8,9%",
-   "streak": 2
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 9456.0,
+   "change": 11.905325443786975,
+   "level_fmt": "9 456",
+   "change_fmt": "+11,9%",
+   "streak": 3
   },
   {
    "group": "Memória/semis",
@@ -619,13 +619,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:2330.TW",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 2180.0,
-   "change": 1.631701631701632,
-   "level_fmt": "2 180",
-   "change_fmt": "+1,6%",
-   "streak": 1
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 2280.0,
+   "change": 4.587155963302747,
+   "level_fmt": "2 280",
+   "change_fmt": "+4,6%",
+   "streak": 2
   },
   {
    "group": "IA/infra",
@@ -634,13 +634,13 @@
    "status": "ok",
    "reason": "",
    "used": "yahoo:9984.T",
-   "close_date": "2026-11-27",
-   "prev_date": "2026-11-26",
-   "level": 2984.5,
-   "change": 3.1271596406357904,
-   "level_fmt": "2 984",
-   "change_fmt": "+3,1%",
-   "streak": 2
+   "close_date": "2026-11-30",
+   "prev_date": "2026-11-27",
+   "level": 3095.0,
+   "change": 3.7024627240743735,
+   "level_fmt": "3 095",
+   "change_fmt": "+3,7%",
+   "streak": 3
   },
   {
    "group": "Ouro/mineiras",
@@ -688,5 +688,33 @@
    "streak": 2
   }
  ],
- "live": []
+ "live": [
+  {
+   "name": "Hang Seng",
+   "price": 22910.71,
+   "change": 0.951498839645204,
+   "level_fmt": "22 911",
+   "change_fmt": "+1,0%",
+   "time": "06:26",
+   "vs_close": "2026-11-27"
+  },
+  {
+   "name": "Futuros S&P 500",
+   "price": 7367.75,
+   "change": 0.8141483939383631,
+   "level_fmt": "7 368",
+   "change_fmt": "+0,8%",
+   "time": "06:31",
+   "vs_close": "2026-11-27"
+  },
+  {
+   "name": "Futuros Nasdaq 100",
+   "price": 27140.75,
+   "change": 1.4038856715860248,
+   "level_fmt": "27 141",
+   "change_fmt": "+1,4%",
+   "time": "06:31",
+   "vs_close": "2026-11-27"
+  }
+ ]
 }
