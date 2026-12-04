@@ -1,7 +1,791 @@
 {
- "generated_at": "2026-12-03T06:41+00:00",
+ "generated_at": "2026-12-04T04:05+00:00",
  "window_hours": 24,
  "items": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Oil Holds Decline as Traders Weigh Renewed Attacks, Global Glut",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1pVeHJOdF91ZHNxYmNtNTkxbm1TckozNndGTVBuSWtsOTNiYWowLXJ5cE9OMlJRV0JTNEJHQWJ6a0c1eWhpaHZtUzZsYlAzU3d4MGtoN3FleFQ0aU9QbWZpdHFiUHpWZHJiOHhuR0hEcm96SGFZV3FRZ29QOW5JSWZFWm13U0ZaQWRYNkpJT0IyQUFHUjBTdHM4R0Q?oc=5",
+   "search": true,
+   "published": "2026-12-04T03:32+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+   "search": true,
+   "published": "2026-12-04T03:11+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "As missiles and drones hit Europe, what’s next for NATO?",
+   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/as-missiles-and-drones-hit-europe-whats-next-for-nato/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-04T03:00+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Reel talk: Can Westminster control the algorithm?",
+   "url": "https://www.politico.eu/podcast/westminster-insider/reel-talk-can-westminster-control-the-algorithm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-04T03:00+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Macron, Burnham and the unlikely phone call",
+   "url": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-04T03:00+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+   "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+   "search": false,
+   "published": "2026-12-04T02:48+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+   "search": true,
+   "published": "2026-12-04T02:47+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+   "search": true,
+   "published": "2026-12-04T02:22+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "search": false,
+   "published": "2026-12-04T02:09+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "search": false,
+   "published": "2026-12-04T01:57+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+   "search": false,
+   "published": "2026-12-04T01:49+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+   "search": true,
+   "published": "2026-12-04T01:41+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Japanese Households Snap Up Government Bonds as Yields Rise",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHc3NUstb3FIaGFHb2xBcVJYNVlJTFhpSDdMZi1fUnJGSHdReUljLWZfal81VUF0NnpwZEo2d1ltQVJucGxjSDhveE56YjFfdHNPME5QcjB5SlMyei0xUG9GbzZMSTgySHlDaHBfUG1fSFlMTVpDaF9KWEh1NEZzY0RuU29mamxhc3hhR0dPM00wRWpIMU9aNXpvazZ6MGNiWlpDNHBWZ1JIS0kyenM0?oc=5",
+   "search": true,
+   "published": "2026-12-04T01:39+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+   "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-04T01:02+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Vera Pinto Pereira passa da EDP para a comissão executiva da Brisa",
+   "url": "https://eco.sapo.pt/2026/12/04/vera-pinto-pereira-passa-da-edp-para-a-comissao-executiva-da-brisa/",
+   "search": false,
+   "published": "2026-12-04T00:30+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
+   "search": true,
+   "published": "2026-12-04T00:21+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-04T00:15+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+   "search": true,
+   "published": "2026-12-04T00:07+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "Tesla chair points to ‘progress’ on SpaceX merger",
+   "url": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-04T00:04+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Vera Pinto Pereira entra em abril na comissão executiva da Brisa",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/vera-pinto-pereira-entra-em-abril-na-comissao-executiva-da-brisa",
+   "search": false,
+   "published": "2026-12-04T00:01+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Eisenkot e parceiros prontos para formar governo em Israel \"o mais brevemente possível\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eisenkot-e-parceiros-prontos-para-formar-governo-em-israel-o-mais-brevemente-possivel",
+   "search": false,
+   "published": "2026-12-03T23:51+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "search": false,
+   "published": "2026-12-03T23:47+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Regresso das SCUT tira 287 milhões à receita de portagens prevista pela IP até setembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/regresso-das-scut-tira-287-milhoes-a-receita-de-portagens-prevista-pela-ip-ate-setembro",
+   "search": false,
+   "published": "2026-12-03T23:30+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Projetos de lei da oposição relacionados com jogos online viabilizados pelo PSD",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd",
+   "search": false,
+   "published": "2026-12-03T23:26+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Bank Groups to Drop Suit Against Fed After Stress Test Changes",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTQ5Z1BGaHRPT2NsRV9zRV9pNllzM3ZZcDhCcGlsSFZmYzkyb1ltVGFjWHRsd1ZVLWZCaGlUSmk4cnRJY3dwX2kyZ3pqTkQwWGlWQmRGUVhGcVBZYTVQM3NtLWxUU2VaWXZHYkxOc2Q0aFZ4TFFPQWtYazhjS3B2N3AwcHhxMkhIMUMxWXVjWDBmZWJQVncyc2NhX2tldlROSDVSNFFXLUJzWDRjUVRjaFVnSQ?oc=5",
+   "search": true,
+   "published": "2026-12-03T23:12+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+   "search": false,
+   "published": "2026-12-03T23:12+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Economia",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZDJOYlVfaWdkWVJ3N183V05uR0RsVndZNzlWRmtrdl9MWXJBQk12bjRhTTk4SnZyVGJGaENycTAtSG1haS15dkphR0Z4V3VtY0pHSU5rZDV0dXE2SHc?oc=5",
+   "search": true,
+   "published": "2026-12-03T23:04+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Desafios hoje, objetivos amanhã",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/desafios-hoje-objetivos-amanha",
+   "search": false,
+   "published": "2026-12-03T23:00+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "De norte a sul, investimento externo reforça o peso na economia portuguesa",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1p1bGplbC1CczF3TUhieTJfekxWZEZvZE1CdW41ZFMtT1FCNm0yT1p4LUF1Zm5pQW9Wb2xNM2lMNlVzX251TC1IdUpYZnM3WldfTWZZNDZXQWxKV2JmUHk4aEVrV0dRZkI1UVNkaFU5bzVSd2t3Wk1Xa2FhTVhiRDhhVFFodEg4bEZjSVNhNGJuRC1sVEYyTmU0dnpIU1l6M1JIdzhZNEdOSGlVdE5oV0VFVXhMdWIzY2p0RGwzYw?oc=5",
+   "search": true,
+   "published": "2026-12-03T22:57+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Plásticos, candeeiros, madeira reciclada e restauração nos Altos e Baixos da Economia",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX0JxOHJZYjNHb0NCbWxIazN0eUdXck9QenNSMnJJNHdfdmhDb205cDE4WFZORU1mcjVINTloUFQ1NU5iOVUyYTVuVVZDMlE5RkotQnBFZ1V6NmtobUo1dWxmS0ZQdzlOSHMtSWozbE5aNTBjUkZxRzZHVklPa3ZFUThfbmFqLV9Bb1FER2Vza3ZBaVdnb3JVZ3EwU1Jjb2owLTNlR3hMd3VieWZoWTIzQ0FPcUdrZVZyRXdEWEhhdGhRXzBxZkQ2SjRKVmc3Y2JtYkxDUENnZWNYXzZCRHd4dDNIcVQzQnBCRzh4UkFZTW1QWW9TTlg2UlVfd0M?oc=5",
+   "search": true,
+   "published": "2026-12-03T22:57+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Dinamarqueses da NKT expandem os seus cabos em Esposende",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzVWRV9SbkpTYWVCQ19SeS1IbTVTWW1yTWVZSFBQSjFSTTJUYnlsMlRFNVBrVFFZcHMxNkxWTGtKenl1NkdRVjJGNFNPdlpFem9qTTdra0xlME5Uc09uOGxoMDItcDhTMUtNYnhNbEhIZGtsTnNNZHBnSElUWXpYUkRjLTc4VE0yaDJiUS15RWlMT1FhQjRkMzRUUnBMalMxRFFDeFp0YlU?oc=5",
+   "search": true,
+   "published": "2026-12-03T22:57+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Enron ditou a morte de uma das “Big Five” da auditoria global",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnpZOTI2MGcwRGVaMHFBcmRCcW5OVTJsN0R3WFowWUhMOWhPVHJ3cnRSVldKenBaMEloX056dE52aEFvNFNrd0U5eFUxLXdieXlZSXM0T0w4c2EtaEZ4MHJLaE5KZWpyZTIzamZLUUNGX21lMmVhVXJKbU1RZUtsUW9YVm1QWUxUQ3MxTldQS2hkVTA5M3dWQUk4RGtFU0lOWFhsYWxfbVJzREFn?oc=5",
+   "search": true,
+   "published": "2026-12-03T22:57+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Rede para carregar veículos pesados segue em marcha lenta",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFdtbzRnSUQ2MDJ1NGE3dmJkZUliWjlCVXYyTzBMZ2JqZFhOOUtmZHNFSVpiR3BtZ0tqazdhZGhabWcwa3hCTk5WQ0tqbkNXRmpiZ3RyS2VWU09zSHFacmtsOXItMHBxcmRRaTR3UkNTWVJDTVFBcms0NF92Vmg1ZXNDcnVRRERENlVWZHFXalVYVk5Oak5ESUw0UllmT1RlNzlWX3RtT2E4UQ?oc=5",
+   "search": true,
+   "published": "2026-12-03T22:57+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "search": false,
+   "published": "2026-12-03T22:50+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Jensen Huang Testimony Analysis",
+   "url": "https://www.cnbc.com/jensen-huang-testimony-analysis/",
+   "search": false,
+   "published": "2026-12-03T22:37+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Cinco perguntas e respostas sobre a centralização dos direitos de TV: valores, críticas do Benfica e como é lá fora",
+   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/cinco-perguntas-e-respostas-sobre-a-centralizacao-dos-direitos-de-tv-valores-criticas-do-benfica-e-como-e-la-fora",
+   "search": false,
+   "published": "2026-12-03T22:26+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
+   "url": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T22:21+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "search": false,
+   "published": "2026-12-03T22:08+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "COMMENTARY: TRADING DAY AI, tech doubts swirl",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa2dIOGd4YzRQUF9GaHhYTEdJUVgwcmU3dnhGbnpXajdBMGc0R0d5ZzZTSzRUcTk0dFlFRnU1bjc0U25DV2tBUlNPSnVwczdEc2VmcnVoaVhaOWlvT3Rzb3g3aU1ROUliZTlaYVZ1NGs1cWV2SkFnUEdfUHhqUFlveG1VeFQxajZzQmtYVi10VkZIa3FWUmJMTlF1SlhzSGZaUjU3VDdB?oc=5",
+   "search": true,
+   "published": "2026-12-03T22:05+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+   "search": true,
+   "published": "2026-12-03T21:54+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Gestavia/Aviapartner e grupo AXS entre os concorrentes à venda da SATA Handling",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/gestavia-aviapartner-e-grupo-axs-entre-os-concorrentes-a-venda-da-sata-handling",
+   "search": false,
+   "published": "2026-12-03T21:40+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "And the Oscar goes to: YouTube. For a lot less than Disney used to pay",
+   "url": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T21:38+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "O imobiliário e o impacto na economia",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/o-imobiliario-e-o-impacto-na-economia",
+   "search": false,
+   "published": "2026-12-03T21:30+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "search": false,
+   "published": "2026-12-03T21:28+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "Jensen Huang Faces Tough Questions",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0UxSllVNWdFSnR6WldOVW56dUkxUjlHVDc4b3J0Q0s0aHowSzZzRVdadVExd2RYaHpydVlCWXltSTBpVzF0YmJWRDJzVHNraHBVOEdUdkdfY3k3Z3N3VnJCbXVFTXJZV3A0dGYwQWtWRWZqa3M4WERPSjdRMlhUSm4zR2s?oc=5",
+   "search": true,
+   "published": "2026-12-03T21:28+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "Huang hammered by senators over AI chip smuggling and national security",
+   "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T21:25+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Dire US encryption warnings leave Europe out of the loop",
+   "url": "https://www.politico.eu/article/dire-us-encryption-warnings-leave-europe-out-of-the-loop/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T21:16+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Riscos de cibersegurança e IA deixam Wall Street sem rumo. Nvidia perde menos de 1%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/alertas-sobre-ciberseguranca-e-ia-deixam-wall-street-sem-rumo-nvidia-perde-menos-de-1",
+   "search": false,
+   "published": "2026-12-03T21:14+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Ex-presidente do INEM admite que greve foi “dia negro” na história do instituto",
+   "url": "https://eco.sapo.pt/2026/12/03/ex-presidente-do-inem-admite-que-greve-foi-dia-negro-na-historia-do-instituto/",
+   "search": false,
+   "published": "2026-12-03T21:13+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
+   "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T21:07+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Portugal pede ao Conselho de Segurança da ONU para “fazer mais” pela segurança marítima",
+   "url": "https://eco.sapo.pt/2026/12/03/portugal-pede-ao-conselho-de-seguranca-da-onu-para-fazer-mais-pela-seguranca-maritima/",
+   "search": false,
+   "published": "2026-12-03T21:00+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "Warren Buffett: Great guy or PR genius?",
+   "url": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T21:00+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Lucros da Vista Alegre aumentam 39,1% para 3,4 milhões até setembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/lucros-da-vista-alegre-aumentam-39-1-para-3-4-milhoes-ate-setembro",
+   "search": false,
+   "published": "2026-12-03T20:50+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "O erro de Carneiro no OE",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/armando-esteves-pereira/detalhe/o-erro-de-carneiro-no-oe",
+   "search": false,
+   "published": "2026-12-03T20:50+00:00"
+  },
+  {
+   "outlet": "Jornal de Negócios",
+   "title": "Senadores confrontam Huang com ligações à China. “Totalmente inaceitável”",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/senadores-confrontam-huang-com-ligacoes-a-china-totalmente-inaceitavel",
+   "search": false,
+   "published": "2026-12-03T20:40+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Plataforma de Media Privados exige 300 milhões à dona do Facebook e Instagram",
+   "url": "https://eco.sapo.pt/2026/12/03/plataforma-de-media-privados-exige-300-milhoes-a-dona-do-facebook-e-instagram/",
+   "search": false,
+   "published": "2026-12-03T20:23+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Lucro da Vista Alegre sobe 39% até setembro e absorve “forte pressão” do preço da energia",
+   "url": "https://eco.sapo.pt/2026/12/03/lucro-da-vista-alegre-sobe-39-ate-setembro-e-absorve-forte-pressao-do-preco-da-energia/",
+   "search": false,
+   "published": "2026-12-03T20:08+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+   "search": true,
+   "published": "2026-12-03T20:06+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Watchdog will pass judgment on UK grid in January after energy boss quits",
+   "url": "https://www.politico.eu/article/watchdog-will-pass-judgment-on-uk-grid-in-january-after-energy-boss-quits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T19:56+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "Treasury Yields Stabilize at High Levels",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
+   "search": true,
+   "published": "2026-12-03T19:52+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Contra “guinadas” no SNS, Seguro espera relatório sobre pacto até 9 de março",
+   "url": "https://eco.sapo.pt/2026/12/03/contra-guinadas-no-sns-seguro-espera-relatorio-sobre-pacto-ate-9-de-marco/",
+   "search": false,
+   "published": "2026-12-03T19:47+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Consórcio da Aviapartner e suíça AXS entre os concorrentes à venda do handling da SATA",
+   "url": "https://eco.sapo.pt/2026/12/03/consorcio-da-aviapartner-e-suica-axs-entre-os-concorrentes-a-venda-do-handling-da-sata/",
+   "search": false,
+   "published": "2026-12-03T19:39+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Inside Britain’s pitch for a new ‘Coalition of the Willing’ — on AI",
+   "url": "https://www.politico.eu/article/britain-pitch-coalition-of-the-willing-ai/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T19:34+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNG5rYjN4Yk5BNVFjc054LVkxQW5hT3ZCTzg4bkhLZ1J5bWNIdFJnTVlQY0NQMEVIbjU3UEpyQl9BZHpTWGdJTHg5UVFnekg2T0E5c0lEbENkM2VsWGoteElucWwtYUROeGk2Q1RuUFZDN1pjbDFVcGtmY2owRm83ZFczenRDZjF6bHBicnY5S2g1Y09NckZWUTFIN1ZmVzg?oc=5",
+   "search": true,
+   "published": "2026-12-03T19:34+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "EU conservatives to formalize break with center left on migration",
+   "url": "https://www.politico.eu/article/eu-conservatives-break-socialists-epp-sd/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T19:26+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Da banca às mensagens: por que alerta a NSA para o futuro da segurança digital?",
+   "url": "https://eco.sapo.pt/descodificador/da-banca-as-mensagens-por-que-alerta-a-nsa-para-o-futuro-da-seguranca-digital/",
+   "search": false,
+   "published": "2026-12-03T19:19+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "European and US tech lobbies join forces to block EU digital tax",
+   "url": "https://www.politico.eu/article/european-and-us-tech-lobbies-join-forces-to-block-eu-tech-tax/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T19:19+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+   "search": true,
+   "published": "2026-12-03T19:15+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Miguel Maya afasta interferência do Estado na gestão do BCP mas não enjeita entrada no capital: \"não sou eu que escolho os acionistas\"",
+   "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPRFdmWktYd3FhY2FHbFR1UUFiUzhKWHlORUVYVHcySEJuWEw1LTV2elpicG5Oa2pGQlkxYW9TQkFCUTM4VGNjVnRpdEdFR2JacVdJazdFNXNBMHhFbzZSelpMNEE5SDZ0M2ZjY1I4WFotWkFDRTdKc216MEhIbGVycWpuQUQxc0tWVzU5ZkVIUFFRVFdOamh2TDd6ZHpUdDhSNE01ZERjR2VxX09HcHJ2TFU4LVd3YUJ1RGFLaVVoMVNEbXYySFljdHVfYTd2UzNNaXJvRU1hNXNkSzcxaFZnenZpeHk5T240M1NnN19GOTRycUg1R0U5YjBLdGp2U01YQ3EtS2JzUHN3ZjV3aDhsZHo2bFI0bEFQdHEwcE00R3BZa3BNdmptemJMeEtybjRlMGd0aUZnUHQ2WUl5b1psVzdOa09WWWktWVE2cU40MVl0ekhVYTIyalhnSVhBWmxIQVpmS0NSUjBHZFpYWlROTjNmUXJLeUhUelp3TW1KVE1RWTFjWDlNY25pSnZiUmVaRkdtV0dCdXNpRk1lcFlGTXowamllWlRDRmdPRHU2cmMtY3pGQk1fSFVINmNwX1pxbWxLMVFvNWpKeXktN0ZYclRzY0M0TGVxQnpEdVE5NmxObzQtb1hRSzh5akoyVmhlOGZ4WVVZX1FqeVVZdFJreVdYaGRyN1VValpuT3JtNURRN2gyR2dEOEhHOU1zdmxOWlJ6ZTNObjNUX0U0aXVmbVd3R2x3V1JJSUFj?oc=5",
+   "search": true,
+   "published": "2026-12-03T19:12+00:00"
+  },
+  {
+   "outlet": "Politico Europe",
+   "title": "Europe prepared for Trump’s next trade attack. It actually came from Congress.",
+   "url": "https://www.politico.eu/article/trade-attack-eu-usa-trump-congress/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "search": false,
+   "published": "2026-12-03T19:08+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Trabalhadores acusam Autoeuropa de “colocar em risco paz social”",
+   "url": "https://eco.sapo.pt/2026/12/03/trabalhadores-acusam-autoeuropa-de-colocar-em-risco-paz-social/",
+   "search": false,
+   "published": "2026-12-03T19:06+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
+   "url": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T19:01+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "BCP soma arte urbana à coleção. Vhils cria três obras exclusivas para a fundação",
+   "url": "https://eco.sapo.pt/2026/12/03/bcp-soma-arte-urbana-a-colecao-vhils-cria-tres-obras-exclusivas-para-a-fundacao/",
+   "search": false,
+   "published": "2026-12-03T18:56+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Projetos atrasados com empréstimos do PRR vão ser financiados através do PT2030",
+   "url": "https://eco.sapo.pt/2026/12/03/projetos-atrasados-com-emprestimos-do-prr-vao-ser-financiados-atraves-do-pt2030/",
+   "search": false,
+   "published": "2026-12-03T18:35+00:00"
+  },
+  {
+   "outlet": "ECO",
+   "title": "Huang admite suspeitas de contrabando de chips, mas recusa acusações de espionagem na Nvidia",
+   "url": "https://eco.sapo.pt/2026/12/03/huang-admite-suspeitas-de-contrabando-de-chips-mas-recusa-acusacoes-de-espionagem-na-nvidia/",
+   "search": false,
+   "published": "2026-12-03T18:28+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckxQU3JfODBMRGlWdWdRN0lmMWJCa3VFVk9wMGRLTDlZWlBueHdfODd3RFk3Z3VmbXhZWklfVUYySEJWU09hMjZCdjFXTFFIYWhQaktyeFdlNXFhT09SMVF4bGtEYWZDZGNlTU9pc2ZvSGdSV09zN01IWGNiRktmeFVha0NUV3kyaWRqVFgxZG0taUxJcWl4SmJNV0Rsc2oyQWowdjNQMzBtSXlKU0RGTW5n?oc=5",
+   "search": true,
+   "published": "2026-12-03T18:12+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUtuTWdmVzVuc29ad21QaGk4djFDUk0zVjhjcVpMenZZb3Y1T3pZaFpyUnpwVWN0MkdfdV81WTJGVndxbGVUVlN3N1M1UHBBQWhpUERyajJiMlpBQ1hzcnlfdm56UGtURnZtRmttM1RGX1lZRU1LRGxycXdZZWY0Z1R2dTZNc3FzTmZZMnNSLXNqaHBTaFNWUzNxeVg?oc=5",
+   "search": true,
+   "published": "2026-12-03T18:10+00:00"
+  },
+  {
+   "outlet": "FT Global",
+   "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+   "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T18:08+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+   "url": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+   "search": false,
+   "published": "2026-12-03T18:06+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Vhils cria três obras exclusivas para a coleção do BCP na Baixa de Lisboa",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGhtZ3RRV09yOTFJUU1sb0VyeXNlY1I3dC1HRVJralNQcnM3SGNRMkNOZ0Fhc0hVMVY2MlFkYU12aXhVNW9lUElWbC1QOTU2LVdqdHhkLW8ycHFJbkZzNzkxOGhzVEZrYzdnR1EzUW5nakszYmlVNkFGYVBsYVBqZjFPZ2R4eG1DQ1FmZ0Z6YXYyLVAwampzSnNBZS05c2lyTXVoZFRHQlItbFpXZGVqTVpDZW15dw?oc=5",
+   "search": true,
+   "published": "2026-12-03T18:03+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "French government bonds rally on Lisnard polling surge",
+   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T17:48+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+   "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T17:08+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Portugal - Ações fecharam o pregão em queda e o Índice PSI recuou 0,81% - Investing.com Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaXQ4TG83YjEtbzZ6VC1uRnpJYi1WWE1QNWE5SVItQWtYZEl1Nmc2ai0xR3ctN1lHQjd3bUxmQ2tlQ0pEcFJmSnI1U0Rpd0hQODdyUjBRdXBlMnBOMVVCYm9EUWthZ1ZBZjZOcHk3M1FjTXFCWmtvR3FxUlNvenFTMVNZNHkwenp3aWhRZTcwbUJjVkljb3NrZTR0Wk15VVZvQ3hhQzhQNzBMRDR4bW83M3RsaTNxU0VERUJJcGltM2VJQQ?oc=5",
+   "search": true,
+   "published": "2026-12-03T17:05+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Número de multimilionários é o maior de sempre e as suas fortunas cresceram 25% num ano",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX1dNNnlFbEtJVExMYUtYRGdEbkFPX1NFMzRCYUlJSmxzbHJacHR3dUhlazQxdWFqTG9rcm9HNE9vd09BRXVnWXJqWUxmQWk2S2xlYlRNX0I0cGRneWhQLXk1NlplUlBMX1pQMDVIVmZSdnVYcEVBc1BMR1JBQzJaTUMxV1MtYk1EOWl2M3otUS1Qb1lRR0M0NW9WTTdyWTRWclRoSHVJbVI0MFkxTkNNakdTSzlEUmdIV0Y5SzFDLUdWLXNPQ0hZRHJVa1dPV28t?oc=5",
+   "search": true,
+   "published": "2026-12-03T16:12+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Cliffwater Caps Fund for Fourth Straight Quarter as 15% Want Out",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObWI1YUFUOXRod1E2a3NaMkdBUF9BcmkybVhPOEFPUEJ0dXMzV2pZRExtWjRQc3hlT2R5azhrNnB0eUdYdHIxUFJYVElNVkNXMXEyaXhweGdOOG9tc3NCQW95M3A0UkdPX2ZyTUxzdEhLbFV6aEVoWmFrekJKXzdjWThEUVJSSWtKbS1pZ0kxcGx4LUN3eUtmQmJBU2NKWTRENFFodGpZZVdMV1gtMHNpQlpPZEE?oc=5",
+   "search": true,
+   "published": "2026-12-03T16:12+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Lucro do BCP sobe 63% para 97,2 milhões de euros até setembro",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTGduS3otandNdHhpLWRMY1lPbU12aHAxWTFqM1I2dWNRenBtX2NYdWdvODJpTVE3Tk82SlFjV0ZKM0owMHRwTDJ2UkYtbG1NaHZTbk5JQUJ6bWxCQTRmMEh0Ml90SlctbVFuV19iSDlmRWp4blY5QlFsUHphTG1iN3FHUlVnb1YxbzRsWXdCT25yUFNqOWMwSGNWd0xKR053d3V1aU9kRGVTQQ?oc=5",
+   "search": true,
+   "published": "2026-12-03T16:11+00:00"
+  },
+  {
+   "outlet": "EBA",
+   "title": "EBA E-mail alert 3 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20323",
+   "search": false,
+   "published": "2026-12-03T16:00+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "Nick Train’s trust delivers worst performance in 26 years",
+   "url": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T15:42+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "Hormel Struggles to Capitalize on Protein Craze",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTBwTFVtS1NKNDktZndGQlVjazJCS2lPdllpWjBleklLelVzdm9JazZBUnJXamFqc3ZLUnNrcGtiaU1ZOTVHc3M4VFVKcU1Rc2tvNk9Ed21wN205Sm9VOEVUSnQ2WmpkTWNHaFNxcHEzRlYySUJtUVl3MlVKOXNMT1VlMnRLbDRkWkE2bFVKVnBoS0ZWWHpKbk50UzVxYUtyb0E?oc=5",
+   "search": true,
+   "published": "2026-12-03T15:40+00:00"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFdqRm5PSDN5VHlLQmw3WlFfeFpzMlhWelMtOUtEMFRuU01OLUtxcG4zcHNKU2pkZFUxc3YxY05rVTR1WEt2d2FOam5ldWxXMEFDYzIzeFpFNmJIR0p6b3FTWTFPdk5HeFk0Qy1uS2thajRpLUNpYmJYSEJPc0FNaFc2eWpvZkN6VEV6b05hbzBZMEZMZV9VSHJVY2JBUFRNX1J4VEVDQldhWlVMMVNYcw?oc=5",
+   "search": true,
+   "published": "2026-12-03T15:00+00:00"
+  },
+  {
+   "outlet": "Banco de Portugal",
+   "title": "Vice-governadora do Banco de Portugal alerta que a forte subida dos preços das casas e o aumento do crédito às famílias elevam o risco de uma correção no mercado imobiliário.",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFowRHVSeFVnX1RnWmZxOVFLemF1a2tmSDJpd2RaNDJ1blppbnJzLU9TdUJtbTFObG5ZanQ3eVNIUDlKdmw0NW5HNC1tQWJQdFFNdWlUU1ZOWFRNeEM4U25FTWk2NTdicnM1eFBGTEFJdmtWRF91cnJXTGkwNmpRdjdMRHNDdWhWX0NRdl9aM1hmVm9ZY1VrdTFQRDljUzc5Smt3TUFtRzlkODh2cTU2a3ZBbmQwTDV4bUNVTnRDbV9EZHNSV2Y3dVktZzVSNllma2g3anpsYTRKc2NfMGRDRnVoVUJ2Zw?oc=5",
+   "search": true,
+   "published": "2026-12-03T14:57+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Estado no BCP? “Desde que seja uma participação de mercado, não tenho problema”",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQkFaSW9GaWhFdWQxVTBTZFFuZ0otejVyY1lzVVB3SWRIb2l3WmRxZW4tZFp4LTl0UUxqVHZCUlhCd2VwcWFCNjJxcFJraFVTQmhHYlBib1NHY2FKSXFEc2NiODcwLUZkbnNidUxmWV8td1pxS2t3TmE0UloxSGFRQ1FKcERWdndwcXB2OEdBQ21LM1JXeVdFSEF6TXR4ZHJKWUtTci1IM2p6ZXA0WV9BQUhHTDFlOEpjSnl5MXJnR2JEMDZFUjByYW5TakFULW0wQkI3eFdPVXg?oc=5",
+   "search": true,
+   "published": "2026-12-03T14:22+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Lucros do BCP quase duplicaram para 112,9 milhões de euros no 1.º trimestre",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYzZFbFo1Tnp5MDZuLS02eEQ1eWNxeVpZdFAzSGhWMl9fQXFKakJoSldjazJQMHVLQXZLZTc0SktRc0tCdlVsTjdYYUFvNHJPUlA1Y3Q0eF9jWkpmUmRyQ0lqRF9CQV9uZ1BDOEVvaTdjNDJ4TUNYNTdEZVl1MlVfT0lKOE5tMlNFTGpBVG5LenlPcXFaZmRpOHJTR0VBS25LMVdHM0l0TTZ6Z3oxU3ZfbnVsLWkteTdTMm16TA?oc=5",
+   "search": true,
+   "published": "2026-12-03T14:10+00:00"
+  },
+  {
+   "outlet": "WSJ",
+   "title": "U.S. Jobless Claims Unexpectedly Keep Falling",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPci00enFjWjlMRDQtYU5hTHFTZ0xLc3luVUh1cEJPSnh2VzVVQmJWOTctOThrbURJZGU0YmVIZG1razE4UjVwdjJ3eU1ta19Bb2N1RjktTHdpN3pUZC1kTTkxWjZKcU9DWFlxZmVSS2U2QnBpWGJPdjRmLTRLbzBwUTB0bGxWZkUwVndaeDVZSQ?oc=5",
+   "search": true,
+   "published": "2026-12-03T13:48+00:00"
+  },
+  {
+   "outlet": "Banco de Portugal",
+   "title": "Vice-governadora do BdP alerta para risco de correção na habitação",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPamR6Q2J2ajNxZEFUTkx6dWRwQWo3b0tYMHhiMXJXaGVFN3dseG9QX1BkYWFTZlFwM0pRdm1UdEx6R3JMRkRnbVpvZThEcURoemY5cWxHMDFyZE0wTDNjTkU4NWozdmo3TDlIWlB6YnNubURGX3hvNS1Ga1Z2ejNWb1JESXF3WUdnNm9zTDVreWN1QXJmTnlrUEYtMnh6ZnlXVnc?oc=5",
+   "search": true,
+   "published": "2026-12-03T13:23+00:00"
+  },
+  {
+   "outlet": "Reuters Morning Bid",
+   "title": "Morning Bid: Online insecurity",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUVJQmhtR2pYdnM5UndCclRZU01raWRXVnBEQ2NRUElrZVBvNGotWnFPTFNQRnYtLVQwWnR3SXRUQkIwUGFVRzdZZ1E5M3ZxUDROcXNoUkJrXzVweDVNemR5cHg2VGw0S3pXeDdTMndpNGVGdWItdjUtMGVPd2I5alpR?oc=5",
+   "search": true,
+   "published": "2026-12-03T12:22+00:00"
+  },
+  {
+   "outlet": "The Economist",
+   "title": "Is AI to blame for the graduate recession?",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+   "search": false,
+   "published": "2026-12-03T12:15+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "Miguel Maya só quer Estado no BCP sem interferência na gestão",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUplQXdIbzRhTTZTaVZGWjk2eFNzRFNRdVVvN1VXeHNUcDRlQVdfOFFZRGg5TVVPRW9ZWmRqR29JQ0xzVldXWnlhSTBDVHh2VVpnenoxVld1NzdkMExjSS10QzRLU1R3cHZpbk1xa0NCcEZIWGlRbzJCVE5nNkdnNnU0V0lIa3VtTkVUWGxmS0VKUTE0eGNB?oc=5",
+   "search": true,
+   "published": "2026-12-03T12:08+00:00"
+  },
+  {
+   "outlet": "PSI e cotadas PT",
+   "title": "“Se Estado entender ter participação no BCP, encantado, desde que seja participação de mercado”",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2RHSHNHLWFrSDMtMjFoV0VtbldxcUQtWXJsTjlMODBCLW1IUUdSUmh4dWZBdUVZOHdqU29TeEZVNkhSTk1sRHY3RHhyRVkwdnlLUjRxLUlOdk5YTGxtRW9SRFVQZTUwWjVkZG14dlZBaWJyVVNBMjRDZVdvRmF4N1pyT2NDcHRTc0JoV2ZnaGJJSlVDWF9TMjYzNkZpMG0xU2RqLWZnam11Z0FWaW9QdnRyZFdNTks1S0pDUi1LZkM?oc=5",
+   "search": true,
+   "published": "2026-12-03T12:03+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "How much of US power demand is actually real?",
+   "url": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T12:00+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "Can AI crack encryption?",
+   "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T11:55+00:00"
+  },
+  {
+   "outlet": "Reuters",
+   "title": "COMMENTARY: Morning Bid: Online insecurity",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlA4YjNjNS12RlY3eU1rYzFTazk3NDcySmJtUTJTQ2doRXo2c05FOUtOVlYxUDVKT013cVZJSWZueWJnN1VjS1FPQlpfeDdOSXp2UHNhZW1XUnBIclhFQS1QdHN0QlBmLVp6ZlhTWXdRSDBZSV94Z19razJEcGVvXzlkS1ZIRVJsUWdhSldPRTRWc1YzY1o0?oc=5",
+   "search": true,
+   "published": "2026-12-03T11:54+00:00"
+  },
+  {
+   "outlet": "Reuters Morning Bid",
+   "title": "MORNING BID AMERICAS-Online insecurity",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOG9sc2dxYTFpMkxpMDhKdnFiN1dHa28xeWUyYU9UM2JybnM1YTl0NjdXclRjTURKUFBIbDA0ak5HblVFWUpKczVmZ1JmZ2ZmVTBjMVk0b1JyTGQxZ3V1al9PN0Z6YmM2NVRJaHhJT0xjeEhoZ1R0WG5nNUF5VlVmNGJGMDhXejVOazBGMFBWcVFwakVMbHc?oc=5",
+   "search": true,
+   "published": "2026-12-03T11:38+00:00"
+  },
+  {
+   "outlet": "Banco de Portugal",
+   "title": "Vice-governadora do Banco de Portugal alerta para risco de correção na habitação",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUFOelMtTTlPdUpFaHFGZjN2dUhnUlVsQVRiYS1MRERURHFrWTdtS0lvZm80eDFjMGkxSkduWGQxV2w5M3NidzVwTE1NNzBhRXY0bEREYnR2YXFSTGp5SmExQkp0ZGkzcXpwVnhRWlc0NDRMMFp2bUxHek8yb3VIUl8tREg0NWpTeVBmUUpJbEhibU5TdnNhQmZDWjFhXzNkLThOb1IzUUwyR2xBZ2VhUmRuSHhtbjBZbXRkd2lxYjNBVkU4Q0s0?oc=5",
+   "search": true,
+   "published": "2026-12-03T11:33+00:00"
+  },
+  {
+   "outlet": "Expresso",
+   "title": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeUZ6UjNkMGRzeVM5YWRMb2RVd3dJVFB6QlhuWTg2LW9acHJlM1RoRUxTZ1BPMG5TUUg4Z3MxUnFjRWZfLVk5elpXakcxQmE4RDloYW5PQ2g4RzN1MlBKd3RXRld0bWxLX0diMm1EeHJHVHFHOFE3ZG12VzNOc2g2dTh2UE9DTlVOMXkxNkY0dlpsLXdhMWpCckFIT3VPZEk3N3ZMNERGTlozNGR4Nm1TbmdEYlgwM2dhekV1di1JSWs5RTk3ck9fMldTYjMtT1FDVjRYdjM5VldzTTVTX0RaTVJydXg1cFRGRGw2czlMMEhnM1FROFE?oc=5",
+   "search": true,
+   "published": "2026-12-03T11:14+00:00"
+  },
+  {
+   "outlet": "Banco de Portugal",
+   "title": "Banco de Portugal regista prejuízo de 1,4 milhões de euros em 2025",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQXJQd2JFRE5uYVlvS1ZXQ0RKdm5TRTFxMGpUQ05hVzBfQ2thMTBpODR1ZEEwWV9QdlFPdi1Cc01tOHNSUkZOQXlEOW5NRm9ZQXY0OFBfMVpVNW1qb3ZaYS15X2dHc21qVHhDVFJtRkMxT0hxakd2Q0RIS01aVVhXYWcyT0lJcFYxUFo2dVJfZlpLTzNFQ2xzbEl6MFhxSFZhQjFzN3lzbFVBRUY5NzZXMVlB?oc=5",
+   "search": true,
+   "published": "2026-12-03T11:03+00:00"
+  },
+  {
+   "outlet": "CNBC",
+   "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+   "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+   "search": false,
+   "published": "2026-12-03T10:51+00:00"
+  },
+  {
+   "outlet": "The Economist",
+   "title": "Is OPEC about to implode?",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+   "search": false,
+   "published": "2026-12-03T10:23+00:00"
+  },
+  {
+   "outlet": "The Economist",
+   "title": "Diversifying supply chains is hard—just ask Europe",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+   "search": false,
+   "published": "2026-12-03T10:19+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "All-night stock trading is here, but it won’t make investors richer",
+   "url": "https://www.ft.com/content/e31ee12f-d5b0-4152-9021-460a759ff8c4?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T10:17+00:00"
+  },
+  {
+   "outlet": "Banco de Portugal",
+   "title": "Dados do Banco de Portugal. \"Stock\" de investimento direto estrangeiro em Portugal aumentou 6,24 por cento em 2023",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNXZfUGZ6SHJaYTRENF9EckZ3QVZ0M3BWTkJEdGNPUWIzOHY5RE5tN3BzcU9LYkZEQkREM1FPcDg5V2w2b3Vzb2NwNkhZZ3hkOHRCUlBsTmVkekVGd2RIV3hZQXF6ZDAyWjNuRUw1ZTdEZmpaSXdkdV9ncEVHai1HVTEweGVveTVVakpLMEVHZTc3MDRLVUJMRHd1VUpETWwwUkZuV2hucXp4aEFWMXBSZHdoRnZ2VmVfMkFyMDJ6SmU5T3VFU0FkRHBFcUJ5aVVVTjV5OTBIN2o3d2gwUEwwYUZvMEsyY0Vv?oc=5",
+   "search": true,
+   "published": "2026-12-03T07:51+00:00"
+  },
+  {
+   "outlet": "FT",
+   "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
+   "url": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
+   "search": false,
+   "published": "2026-12-03T07:30+00:00"
+  },
   {
    "outlet": "Banco de Portugal",
    "title": "Banco de Portugal atrasa-se na compensação aos credores do BES e não dá novo prazo",
@@ -10,114 +794,37 @@
    "published": "2026-12-03T06:38+00:00"
   },
   {
-   "outlet": "ECO",
-   "title": "Acrobacias, malabarismos e equilibrismos",
-   "url": "https://eco.sapo.pt/opiniao/acrobacias-malabarismos-e-equilibrismos/",
+   "outlet": "FT",
+   "title": "The Buffett exception",
+   "url": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
    "search": false,
    "published": "2026-12-03T06:30+00:00"
   },
   {
-   "outlet": "CNBC",
-   "title": "Stock futures mixed after Dow extends gains for a seventh day: Live updates",
-   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-   "search": false,
-   "published": "2026-12-03T06:08+00:00"
+   "outlet": "WSJ",
+   "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3?oc=5",
+   "search": true,
+   "published": "2026-12-03T06:15+00:00"
   },
   {
-   "outlet": "ECO",
-   "title": "Derrapagem da despesa líquida e alerta de Bruxelas",
-   "url": "https://eco.sapo.pt/especiais/derrapagem-da-despesa-liquida-e-alerta-de-bruxelas/",
-   "search": false,
-   "published": "2026-12-03T06:00+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Financiamento do FdR em 2027 garantido apesar do chumbo do Constitucional",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/financiamento-do-fdr-em-2027-garantido-apesar-do-chumbo-do-constitucional",
-   "search": false,
-   "published": "2026-12-03T06:00+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "search": false,
-   "published": "2026-12-03T05:47+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "China plans rules to stop people falling for robots",
-   "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T05:46+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-   "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-   "search": false,
-   "published": "2026-12-03T05:43+00:00"
+   "outlet": "Banco de Portugal",
+   "title": "Banco de Portugal atrasa compensação aos credores comuns do BES",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONERWc0p0VVBLUU9QTkdXdUh0dHdKYkRMMmREWlJDWFloUWdFY2E1SXkxSHpKWFpVcnVVMjg3T3ZjbXFKNE9UY3dfVGtRV0tLTU9aUDg0aUtUcUhOOTh1R05wYnpvUDNOblpuc0V1Vjl5MHRiaVphakRYcGRyOEtjdGRQc2doWWxpeVNZU2FZY0JjdGFPVF9TSG5LVQ?oc=5",
+   "search": true,
+   "published": "2026-12-03T06:05+00:00"
   },
   {
    "outlet": "Reuters Morning Bid",
    "title": "Morning Bid: Nvidia slides as Jensen twists and Teter totters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjU2Z2VIckZRdWFoYWdLZTZObzlxRkY3THhWOUp6c0w3RXg3dUtEeV95Ti1mbnplLVE5ZlFwZDljeGlweXhYSVpKVXByb1B4bHhwREFSLUVfTVY1Wk9uTEJMNHJ6c2lFMFdvQnVMbk1DZ2xvTUo4V1dDeDRBZGwxVnUyZw?oc=5",
    "search": true,
-   "published": "2026-12-03T05:33+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Oil Extends Two-Day Gain on Report of Intensified Hormuz Clashes",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlM5aExlSkk5NG4za0xZZUdjaXhYSGVNZjFHdWxfUFFWMVVfQU1XTDI2TGt6eUZFTEhvSEVoNzc5OXZfVDhyTVJwb0NZbTVuMV8yUzJxT3dBX3lmSWxtWm9laDFSNjFFcDVyVFBlT1ZHZWFZeV90SEl4cEJ5Rmp3cklsS2tpMWVGWWRRcS1aa09rQW1kY2FPTGp1aGo?oc=5",
-   "search": true,
-   "published": "2026-12-03T05:09+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Meet the EU’s unofficial national security adviser",
-   "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/meet-the-eus-unofficial-national-security-adviser/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T05:05+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
-   "search": true,
-   "published": "2026-12-03T05:01+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "Lineker and Drogba join footballers pushing for Fifa voting rights",
-   "url": "https://www.ft.com/content/1639b3eb-07de-4e7a-af14-d9f3595e255c?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T05:00+00:00"
+   "published": "2026-12-03T05:36+00:00"
   },
   {
    "outlet": "FT",
    "title": "UK pension funds’ exposure to British stocks falls to record low",
    "url": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
-   "search": false,
-   "published": "2026-12-03T05:00+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "Don’t blame politicians for our economic woes",
-   "url": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T05:00+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
-   "url": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T05:00+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "Buffett family foundations face $8bn annual giveaway",
-   "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
    "search": false,
    "published": "2026-12-03T05:00+00:00"
   },
@@ -129,13 +836,6 @@
    "published": "2026-12-03T05:00+00:00"
   },
   {
-   "outlet": "FT Global",
-   "title": "America’s super-rich are on the move. Destination: Nashville",
-   "url": "https://www.ft.com/content/e6752f70-5137-4e64-a569-7da7f7c4e947?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T05:00+00:00"
-  },
-  {
    "outlet": "FT",
    "title": "Your stodgy bond fund may be turning into a bet on AI",
    "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
@@ -143,711 +843,16 @@
    "published": "2026-12-03T05:00+00:00"
   },
   {
-   "outlet": "FT",
-   "title": "Shipowners resort to double oil transfers to evade Iranian threats",
-   "url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
+   "outlet": "FT Global",
+   "title": "The unlikely policemen of Wall Street’s new money machine",
+   "url": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
    "search": false,
    "published": "2026-12-03T05:00+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
-   "url": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T05:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Der AfD-Regierungsplan für Sachsen-Anhalt",
-   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/der-afd-regierungsplan-fur-sachsen-anhalt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T04:30+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Make the EU ETS work for affordable energy",
-   "url": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T04:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "How to make the right choices for heating",
-   "url": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T04:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Strengthening Parkinson’s care through coordinated support",
-   "url": "https://www.politico.eu/sponsored-content/strengthening-parkinsons-care-through-coordinated-support/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T04:00+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-   "search": false,
-   "published": "2026-12-03T03:51+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Présidentielle : le gouvernement se prépare à faire face à la désinformation et aux ingérences dans la campagne",
-   "url": "https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T03:24+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
-   "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T03:13+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Andy Burnham keeps starting ‘national conversations.’ This is what he needs to do next.",
-   "url": "https://www.politico.eu/article/andy-burnham-keeps-starting-national-conversations-this-is-what-he-needs-to-do-next/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-03T03:00+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "search": false,
-   "published": "2026-12-03T02:44+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Indian shares reverse early gains as caution prevails ahead of RBI rate decision",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU5qOHk2SkFPSEYtcGdET1RkNmlIVXVMLVI5Z29NRU9iT0NiVC05ejBGU2NydzRhVkxENDQ1VFdJVk1lY0pGd19VZmRqUjNDamVxckpsbTA0MDJzNHo2YWM0a19NS2xxc2lzMjVqbC0xVTlyeFdfakh5aVV3eVJla1VWY1hoRXdGS3k4aFl5UnRBa1p5MjRsWGUyNG5semFjNVM1aHczdmVpV2ozczMxeW85QV9VUQ?oc=5",
-   "search": true,
-   "published": "2026-12-03T02:25+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Asian Stocks Rise as Tech Rally Resumes",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkRTUVVycHNyX2JzRDdyZExjem1neTFubEZndi1EUEV1T2RveVk1alByNDIwMTRDV1RSSUdsams2WDV5OEJhYUNmZE1mMTg2aG03ckRveXFMcGVlSDBUTUxPUEFwOFRqMk9HYVJuQUJBZ01IZDFSQU55U0hjdmJBalVRbDNkdUNmWEp3?oc=5",
-   "search": true,
-   "published": "2026-12-03T02:23+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-   "search": true,
-   "published": "2026-12-03T01:44+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Dollar rallies on US growth, interest rate bets",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
-   "search": true,
-   "published": "2026-12-03T00:40+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-   "url": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-   "search": false,
-   "published": "2026-12-03T00:34+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
-   "url": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-03T00:19+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Barómetro CIP/ISEG prevê aceleração do crescimento em cadeia no final do ano",
-   "url": "https://eco.sapo.pt/2026/12/03/barometro-cip-iseg-preve-aceleracao-do-crescimento-em-cadeia-no-final-do-ano/",
-   "search": false,
-   "published": "2026-12-03T00:01+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Gigante europeia dos semicondutores compra portuguesa PICadvanced com 70 trabalhadores",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/gigante-europeia-dos-semicondutores-compra-portuguesa-picadvanced-com-70-trabalhadores",
-   "search": false,
-   "published": "2026-12-03T00:01+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Estudo propõe fundo climático com dotação anual garantida para o norte",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-fundo-climatico-com-dotacao-anual-garantida-para-o-norte",
-   "search": false,
-   "published": "2026-12-02T23:47+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Costa condena onda de ataques russos à Ucrânia e garante apoio inabalável a Kiev",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/costa-condena-onda-de-ataques-russos-a-ucrania-e-garante-apoio-inabalavel-a-kiev",
-   "search": false,
-   "published": "2026-12-02T23:45+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "EUA fazem balanço positivo dos primeiros 100 dias da \"guerra económica\" contra o Irão",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eua-fazem-balanco-positivo-dos-primeiros-100-dias-da-guerra-economica-contra-o-irao",
-   "search": false,
-   "published": "2026-12-02T23:29+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Luís Neves e diretor nacional da PSP vão ser ouvidos no Parlamento sobre cargas policiais",
-   "url": "https://eco.sapo.pt/2026/12/02/luis-neves-e-diretor-nacional-da-psp-vao-ser-ouvidos-no-parlamento-sobre-cargas-policiais/",
-   "search": false,
-   "published": "2026-12-02T23:28+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "search": false,
-   "published": "2026-12-02T23:16+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "search": false,
-   "published": "2026-12-02T23:09+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Procurador-geral da República assegurou que investigações em curso não limitam comissão de inquérito a Luís Neves",
-   "url": "https://eco.sapo.pt/2026/12/02/procurador-geral-da-republica-assegurou-que-investigacoes-em-curso-nao-limitam-comissao-de-inquerito-a-luis-neves/",
-   "search": false,
-   "published": "2026-12-02T23:07+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
-   "url": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T23:05+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "China’s Oil Industry Turns to Plastics, and Global Rivals Feel the Heat",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHFFSkZiTFRDT0NvMnFhWVl5MnFHNm9lMnNPZWkzeV9ka1R1UEw3VzRlVklpREhPZmJOMFBQOVI4bzVQSmJPMUFWVHhGWlVXbUg3TTRSbFM2ZEZlVDRlRjRjZnQ3NzRBREM4QzhReloxb291MVo2eVV2Tk9pZlVqMk5FallBTDhkNks4NXdYTTM5eDFDUklRd1c4a3FDSmNWQ2lRczFYY3JhVHFkY1ZyNFdHMjRZekVIZXVxNm1n?oc=5",
-   "search": true,
-   "published": "2026-12-02T23:00+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Na esquina do mundo",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/na-esquina-do-mundo",
-   "search": false,
-   "published": "2026-12-02T23:00+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "Socialists cornered as EU conservatives refuse to shun the far right",
-   "url": "https://www.politico.eu/article/eu-socialists-cornered-deadlock-far-right-manfred-weber-iratxe-garcia-valerie-hayer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-02T22:53+00:00"
-  },
-  {
-   "outlet": "The Economist",
-   "title": "Unpacking Warren Buffett’s remarkable record",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-   "search": false,
-   "published": "2026-12-02T22:49+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "NATO’s fear of escalation divides allies on responding to Russia",
-   "url": "https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-02T22:33+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Huang aparece em evento da Nvidia entre dois depoimentos no Congresso",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/huang-aparece-em-evento-da-nvidia-entre-dois-depoimentos-no-congresso",
-   "search": false,
-   "published": "2026-12-02T22:31+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
-   "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T22:02+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "O tempo nunca volta para trás, Tony",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/carlos-albuquerque/detalhe/o-tempo-nunca-volta-para-tras-tony",
-   "search": false,
-   "published": "2026-12-02T22:02+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Quase metade da população rural da UE vive em casas com pelo menos dois carros",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/quase-metade-da-populacao-rural-da-ue-vive-em-casas-com-pelo-menos-dois-carros",
-   "search": false,
-   "published": "2026-12-02T21:55+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "U.S. Stocks Mixed as AI Rebound Stalls",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTjI5QnczNzNySXFXWWlPUFVmcV94amFjNUwzbTYzcXdSZDZSVzc5ZUVLaEZCei1BOWtvMFBoWndJcEtOenRDeHF6b1Fkc3dhOWI5UUllQXJUUFEwQ2tEMjdVV3RvVXVGTm81UXlldmhIWjlSbGF3NUxXeXhNOGxrOUVFRTZ1YUZl?oc=5",
-   "search": true,
-   "published": "2026-12-02T21:45+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Bolsas e casinos",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/bolsas-e-casinos",
-   "search": false,
-   "published": "2026-12-02T21:30+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Anne Applebaum: Os Estados Unidos já não têm as cartas na mão",
-   "url": "https://www.jornaldenegocios.pt/o-poder-de-fazer-acontecer/entrevistas/detalhe/os-estados-unidos-ja-nao-tem-as-cartas-na-mao",
-   "search": false,
-   "published": "2026-12-02T21:30+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
-   "search": true,
-   "published": "2026-12-02T21:24+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Israel prevê exportar 90 mil milhões de euros em armamento em cinco anos",
-   "url": "https://eco.sapo.pt/2026/12/02/israel-preve-exportar-90-mil-milhoes-de-euros-em-armamento-em-cinco-anos/",
-   "search": false,
-   "published": "2026-12-02T21:20+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Nvidia’s Testimony Continues | Markets P.M. for December 2",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SV2ZLMFNyTUhWcS1BX2NsLWxUZEN0TzJnU2RLWWhERmNINVhwOTVPcUtQNUg2RWRtOWZ6Z0Y2cmF3UWdtMTdHSUthZHFvZFlPbUlreTctM2pYYVZXMVE5VUV4X3ZfSnN3cGpyZ0FkMGdVM2lpZEJWZ0x3?oc=5",
-   "search": true,
-   "published": "2026-12-02T21:19+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "US tech stocks fall after Huang’s testimony in Washington",
-   "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T21:18+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Enviar Orçamento para o Tribunal Constitucional? “Quando chegar a Belém, decido”",
-   "url": "https://eco.sapo.pt/2026/12/02/enviar-orcamento-para-o-tribunal-constitucional-quando-chegar-a-belem-decido/",
-   "search": false,
-   "published": "2026-12-02T21:15+00:00"
-  },
-  {
-   "outlet": "Jornal de Negócios",
-   "title": "Wall Street em terreno misto com investidores a afastarem-se dos chips. Nvidia cai mais de 3%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-em-terreno-misto-com-rotacao-para-longe-dos-chips-nvidia-cai-mais-de-3",
-   "search": false,
-   "published": "2026-12-02T21:13+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWNkZ0JobWZ2cE1uejVUMmx4MU5RSm1CeWpOLVJQdldzYU5HNHBMc2kweHM4OHpxN0ZkLTRVem1Zc0tvcEd3eFpGbkZFZFlMNTdvTXd4M0Vqb0FMbmpONjhCY1lVbndDSTZwcnpTdGwySTgtRHJFMXo1QlMweVRQaTRmeGNDSTl2UTlHX2VMdmRKRzA1NnZZNXludWNSQVkxZm9Wb2V5RkhVQm52X180NzBCUW8?oc=5",
-   "search": true,
-   "published": "2026-12-02T20:59+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Norte, sul e ilhas. Soletes Repsol distinguem 50 estabelecimentos portugueses",
-   "url": "https://eco.sapo.pt/2026/12/02/norte-sul-e-ilhas-soletes-repsol-distinguem-50-estabelecimentos-portugueses/",
-   "search": false,
-   "published": "2026-12-02T20:55+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "search": false,
-   "published": "2026-12-02T20:50+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Carros elétricos ganham terreno, Tesla consolida liderança e mercado em geral cresce 8,7% em novembro",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY016T3VFUnFYMGtUM1dYaWdqTmJSenpySVA3ZGVjLUUtRDZLT0RSU2JsNHFpbVBDYmFiS3A2dTB6bEJPVDVNbWNLRWRpcEEyS3dxRGw0Vmp6Nk1sLVp2SHVraHJYVHFzRGdMc3pLUG9ZZXZfM3Y3RnROX0FQc2puNkhtR0YtRWhmeWNUUDVyMGZ6RWp2dFVNcTEzdHNJWkdUTmp2dG82em40TWtVT0haWFJCaHhEdl9qUXZkN0xxLU9MX2owSEI1YkVSWEZUYWVCeTBGeU55N2dHRWpveW5uNQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T20:24+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Onze empresas portuguesas distinguidas em ranking de desempenho climático",
-   "url": "https://eco.sapo.pt/2026/12/02/onze-empresas-portuguesas-distinguidas-em-ranking-de-desempenho-climatico/",
-   "search": false,
-   "published": "2026-12-02T20:16+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Lei da mediação imobiliária inclui regras sobre angariadores, sanções e publicidade",
-   "url": "https://eco.sapo.pt/2026/12/02/lei-da-mediacao-imobiliaria-inclui-regras-sobre-angariadores-sancoes-e-publicidade/",
-   "search": false,
-   "published": "2026-12-02T20:09+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
-   "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
-   "search": false,
-   "published": "2026-12-02T20:06+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-   "url": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
-   "search": false,
-   "published": "2026-12-02T20:02+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5aekRMUENMWUlmdEhReTRoLUpJSjJSb0VRN0lXNW1yUnVYSWJnZlo2NXBQVTZ6bDVSNmw3b1lOWURDZDdieVZFZ3VhcHVFb3N0SWNwWnpwTDJxN1RUZVZRT19kbVZlaEQ1VVRSVFBXOURCaExhX1FFVmRDVE85U1V5VHY3SlEtRVpFUUJkQ09ZbXpKRkxvMlY0b0xQM2UtM0JHQkNSMWstQQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T19:42+00:00"
-  },
-  {
-   "outlet": "Politico Europe",
-   "title": "German embassy damaged as Russia bombards Kyiv again",
-   "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "search": false,
-   "published": "2026-12-02T19:23+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "ChatGPT lança Dots em Portugal. Já pode criar o seu próprio agente pessoal de IA",
-   "url": "https://eco.sapo.pt/2026/12/02/chatgpt-lanca-dots-em-portugal-ja-pode-criar-o-seu-proprio-agente-pessoal-de-ia/",
-   "search": false,
-   "published": "2026-12-02T19:15+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Hedge Funds Emerge as ‘Shadow Dealers’ in Government Bonds",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTNaVGV3TGRUZDR4elZGcndFc0ZKZ3d6a0ZWTTljdG1uRGdxcktsT3YwVTUyZ0NZQTIzSzJLbkxnLTBNVlQxX1JnNWQ2UVByUDFCWWN5eXRJTDkwRTRPelRqYThtdE5uRWQ0NlNqbXJsbWFEcFZVTTVodjdreVRqWnRacXBqVXNVRTNhZ1E4ZWM0eDJuSjFzZEFXTUhWM3Q5V0pWUEJTS2JOclJZOHU5TkVmWQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T19:03+00:00"
-  },
-  {
-   "outlet": "ECO",
-   "title": "Espanhola Healthy Poke chega a Portugal com plano de dez restaurantes em Lisboa e Porto",
-   "url": "https://eco.sapo.pt/2026/12/02/espanhola-healthy-poke-chega-a-portugal-com-plano-de-dez-restaurantes-em-lisboa-e-porto/",
-   "search": false,
-   "published": "2026-12-02T18:59+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Warren Buffett: como passou de distribuidor de jornais a multimilionário?",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlpqRGZoSFdpV1dZdW5TV1VONlg1WEttUXVGTndJVjFSNjAyMl9EQ0JQRlRmU1ZYN1FOcEUxampqRm01c3dVLUZpZ2RGdTFIbU1KS0NMOHRwdTMtR2thN1JoUVlLazhPcTczVVNUMkRUdjVvVklZLVFBRm1LcElGcHc4MlRPelZpUFNuc3U3b3MwVWJKUjJzeWhkWVFWS0EwcXBJWTVmQ2p5N3liQ3ZQRkx2OTVqeDlNRTZpYnVkd0c4enhXY0NwX1VNMDNKM01nc2ZfNkQ0OA?oc=5",
-   "search": true,
-   "published": "2026-12-02T18:20+00:00"
-  },
-  {
-   "outlet": "CMVM",
-   "title": "ActivTTa sem autorização para atividades de intermediação financeira, diz CMVM",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFBzTl9HVU56a1RTTDNhRTRwU3AzRm94WjB3dWJ5UDJRRjBuaDZ6Y0piYTE4b01adEJRUDVwQ1oxUDZhMXNTMUFBNWc5UjUwYWVYN0ZZWE96a3R6MHJiSjFjcUxpRWtDLXNraDdjZloxSTUwdWNmbFlSWDlYUGZtUGdMS0FVQk4xMEF4QlU3cXA0Zm0ySTRvYTEtb2t0NnFKY0JJNTEtSmU2dw?oc=5",
-   "search": true,
-   "published": "2026-12-02T18:16+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T18:09+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "UK decision on Rosebank oilfield unlikely until next year",
-   "url": "https://www.ft.com/content/b1176c05-7d7e-482b-96a1-809f729b7611?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T17:38+00:00"
-  },
-  {
-   "outlet": "BCE",
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "search": false,
-   "published": "2026-12-02T17:30+00:00"
-  },
-  {
-   "outlet": "CMVM",
-   "title": "CMVM alerta investidores para a falta de autorização da plataforma ActivTTa em Portugal",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0l0TnQ0RlRSUU03S25Xb040aF9jYm0tRUZKRkdNOV8wVUxKME1uUnpZZEk1Q3lUTGIwOExEREp0dzl3RWFwd0p4VFpzc21CYTBiNWRIWlJrSXFaMGJiQm55UUhhaUxxWEQ4SjFCcldCTkd0NmloLXJTVENsc0EtY3liWnVCTlhBTzM0aGZGZEJFS3liLURMd0dPRlFUdjJuaFQ2c0stbDZTblZoSTF0d3l4SE0yS3M5dVE?oc=5",
-   "search": true,
-   "published": "2026-12-02T17:20+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
-   "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T17:06+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
-   "search": true,
-   "published": "2026-12-02T17:02+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Buffett's long-term investing style more relevant now than ever",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHJiWjVxU1RjOWYydUVMTWFVR3RDckNxYlN2TWNDeFpQRDRWSkswUml1eDlXWk44QzMtUzU0ZURad2xwWUZ2WHZwcjBrTXZzUFo0VlRDLUpjYzlacGV1NmNrOWF1X3dsa1B0QXM1MWx5MHJQUHU1bnM2RWo3clhtcU9tcHdiblpOUVJPUW9vNWZRdW53a0g4LU8yYmhpOGVwVnZtV2RiOTFVbGJsODJuYXNmTi1CTTZGLVNNaEZQR2Y?oc=5",
-   "search": true,
-   "published": "2026-12-02T16:42+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Antonio Filosa, CEO da Stellantis, assume presidência da Associação Europeia de Fabricantes de Automóveis",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2U3LXczRWNQSXJIcGZqSUp3cjRFVks4YTJ5WjNtcXF1MVpyeW0tUW1fX19NZG9MbXkycjFOUEp1X05ERm93ZTVJaG1pbENydGpleXdtOEg0aE9xZTRXT050ZF9Wc2tCbTRCVTJBMWtQdm5HLTg1c3RYSU13cUpDZmVoTmJKUmtwMGRka2o0NUszT3BJenpsWWpuVHZYZDNBX1ozbkpSZjdMRXU3dGxFMEhEaG9WY1Fxa2dkOWs5UDc3bTVaN3hiWXE4MnVkUGRwYXl4eU9pRV9SYzhNSEtmYWhfN0ROMEt6b1dGYXhxXzljelN3?oc=5",
-   "search": true,
-   "published": "2026-12-02T16:09+00:00"
-  },
-  {
-   "outlet": "EBA",
-   "title": "EBA E-mail alert 2 December, 2026",
-   "url": "https://www.eba.europa.eu/node/20317",
-   "search": false,
-   "published": "2026-12-02T16:00+00:00"
-  },
-  {
-   "outlet": "BCE",
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "search": false,
-   "published": "2026-12-02T16:00+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "search": true,
-   "published": "2026-12-02T15:51+00:00"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
-   "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
-   "search": false,
-   "published": "2026-12-02T15:44+00:00"
-  },
-  {
-   "outlet": "CNBC Economia",
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "search": false,
-   "published": "2026-12-02T15:25+00:00"
-  },
-  {
-   "outlet": "BCE",
-   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-   "search": false,
-   "published": "2026-12-02T15:00+00:00"
-  },
-  {
-   "outlet": "FT Global",
-   "title": "Norway replaces head of Nobel Peace Prize committee",
-   "url": "https://www.ft.com/content/8b634ddc-a486-48dc-83e9-65509bb289e6?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T14:57+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Brazil economy contracts for first time since 2021 as high rates bite",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQU90ZTF4c1U2dGhaNTUyQ1A4VWY3OFgtWmlPTjVBY3pkS0ZCV2ZPc1UtMnRSZXNVMTE0TEtvYzMybllNYl9XdTZOVTV2RVN1X0tReFp6SUVBYktmTVNLa2tWdFk0dmE1R05xMnkyVTR0aW9QMExoZ3dmYnlDRHpaMTJJSUFiZkgzZ1RFb1BkWUozX0lwQ21HX18yX3l1M1l3UUUxOHlPX2liQy1Cdkk4cC15QUlzT0RReVNR?oc=5",
-   "search": true,
-   "published": "2026-12-02T14:34+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Adeus à sardinha fresca até 2027?",
-   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxONWstRnFDZVpYaWNVYjlNVEtmUV8zSTNGSkx3MGdUZ3hibWVmT09LdjdaTkg0bWYxWTFuSUZJdTVoWDhXdy15X0ptU2d6RUpjRllxdUtrTm1FaXRyTFhTR3Fhd0RkNnJIMHh2TU1ZS3FRb1RzU1dab3pJVEQ4MlJrc0xldFVTdVg2c3lOMVdZMzZVLVVHVkcxMkF6bXhUNDJocF84WXBPZmxqMzdMRngzVkJ1bi0wUlRFeVBDRWNnXzF2WlhDcFM2aFduMGpkeV90bFUzS1lRcEpsMXJfdGZoQnVaSU81NWxCYjMxY3djSUZGMkoyaGZtRTFvdFdQMkZZeVBkNzR6OUxwZkpKWklzcXk2Q1BMYVdvUXZlckU4WEo0NnlUb0oyeVpOVWxxbmRlNk0ybXBkNHVEU04yZ0hIN18tbm53V1NRX25xVzlZUjJFdlV6NDh3X0dnUHpkZmlzTWQwWjVWSzNvcDEzLXc?oc=5",
-   "search": true,
-   "published": "2026-12-02T14:27+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Novos contratos de empréstimos à habitação recuam 1,8% em outubro e prestação média mensal atinge um novo máximo histórico",
-   "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxQcHRQczhCUUlXRkxnSjJFTzR1NTZLS29UMXJhdnlhNXFFV0VhdFBia2lXRWJVb1JRR245R3pnSXc3bTNHM2JmVXp4ZWx1bElXYXM1cFJ3cjRyX21maGVnY1RCVUlldmxHX0RSTHhTS1l6dm5DWEl6VWk5dmlvN0ZLSnM2eTVEVlJRYzBaNl9kUDRoZ2wwN25PUXJhMkI0cHBZTEZFaDZWYjNDQkpqQ3dPMElPMFdyY1JOejFIVzlBMm5HSWtBVWUzbUlKb3pNZlNabUNLLVNuRms1V2tPbFg4MnM5d3VwQktiZlh1RlNkY1BjSklQR2FXUEJleXBvTy1OVUFKMTBjd2FqTWNjWW1CeHJRbEp1UEdMS29yS2xFZG9yMmNrbWx6QkxpTmRORGhJYnFXZjlkc1BPbUNsLU9qMXktcFJ2Q2VFQnBWS2lOaWk0cUZMa19XZHpRV1d6T3pXX3R3eWF4dDhPRDkxZXlnM0NnSnlQcGt3N1FQUW5OYXpTdXZVUlp1MmNGeG1CWlpzVHhTdUplQ1ZwdERlWEVmRVRvSEtSMG1XdFVNeHhlSndaTXg4VGdWVXhzb0FFWEJ4eFJjYnJ1VnNuZll4ZXpvWUFxZlpGVUYtaTRFVWJhMFpXRTFDeEd1MFZJeHBjNm9yWTRRRzlPMWpWeUFZbmdBR1h6X3hOTl9NLTFpNHNuem1GUzdwSUxWOVMtYkF3QQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T13:17+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Warren Buffett versus the world’s mightiest hedge funds",
-   "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
-   "search": false,
-   "published": "2026-12-02T13:00+00:00"
-  },
-  {
-   "outlet": "CMVM",
-   "title": "CMVM alarga comparador de investimentos a mais 163 fundos mobiliários e imobiliários",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHNrLXN1d2xsejlsXzFZcWpCcmNscmNJdV9DU2xxYzFGN3JjUU1BWWpOTTVTTF9BZ0JKNEIzdGQwb1ZyT25uOGdaUkgzWHo4dGM5bHhGSXQtMlRGUko2bGI4RGNWZEtPTU0zUlN6b0hfMTF2SFFHNzhpenEtMEhkZUtrUkp1Qklzcmd4SjRWTDdEUXV0RzFURGtYZnY4UFZUM3pSbE9TcUkwaXNxNGI4OHRHZFJjZw?oc=5",
-   "search": true,
-   "published": "2026-12-02T12:58+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVldGUWxUUXlNdnpRZUI5TFhESDA0RmJSMlU3ZjVuZWdwRk5ndmcwenJHR0I1SmZCNGQzSDBOX1dxZkI5MldfUFpyZ0U5Zklfc0ZtRGIxSmJZV2J0RFRDUDFUX2lxX3hNX2JObmNRLUo0YnpTamRoUUg1NlpkSWlVbnlvRzJVSkJwVlBGbU5RLTFPc0N6RE9CVTlfQUdlU1FleUNUcVNiSVZsTzAybUVpY1dMTQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T12:13+00:00"
-  },
-  {
-   "outlet": "Reuters Morning Bid",
-   "title": "Morning Bid: Homage to Omaha",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SeDE2a3c3bnRMRGtWRkdfRWI5Q3Y5aG1VQWRVYW5lc1E1Ni1PQzYtczUxeVN4N1UzTVd0ek1xbmdnZ2FrYm5wckVjeFREOVlMUmN1QlJ1VTktOE9GQnNNXzhRVU0wVXNiVzhTVE1xNkJmS1FW?oc=5",
-   "search": true,
-   "published": "2026-12-02T12:00+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVpEZEN1aGhEcXdVaXZmT0hPTXF4QVZ4WGl0bzAyOEhJRW9tM0hWQlg2cEVydFVTZjBDNTEwbGEtYVRjbm4xaV9ZQW9QU2YwejlIYndFWEgtN2JzMnRSeldYN0w2TzM5Qk4yTU1tdjNPdGlZbmFreWpNZmxGLWpzZ3k3Yk54NGFZR0wyRHBVdkdGa0tGOFBYaTU0Z3FaUm9QNEFjNDYwbDB2NnJjOXlmX29aSXY?oc=5",
-   "search": true,
-   "published": "2026-12-02T11:49+00:00"
-  },
-  {
-   "outlet": "Reuters Morning Bid",
-   "title": "COMMENTARY: Morning Bid: Homage to Omaha",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVd0QnBkbEdmYWxnV2UzT3BSNTE3U2thZVNkR1NoVW0zMHpMQnR4Z0Vxc2dkMnozT1R0bkFtNExaci12REVNTWlnME9NUTRRTHhvX290b3hodjdjUEpPemtNR2ItTlcwdS1YbERzS1lXQkFxdV9vMVNwLXBRdkVsc25qMUNiQU5nZHYtZzRqUDBfNF9KeDlR?oc=5",
-   "search": true,
-   "published": "2026-12-02T11:48+00:00"
-  },
-  {
-   "outlet": "Reuters Morning Bid",
-   "title": "MORNING BID AMERICAS-Homage to Omaha",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDd6M29fcEQ3OFVpZDM3SUVib3dEUFBRRXh3U0xEdXdoM3hjVnpXdV9QSEpvOXpvYXN5Umt3WTFxYU8ySEhZcWFQODhzUlQya2ZJcDRIal80ZGdXTk1EUnhfMW9UNjRZekFycWx1cE9HM3RlNXVMOEM0am9hTzBCczkyMVI5MF8zQm9nZVM4bm14Qmc?oc=5",
-   "search": true,
-   "published": "2026-12-02T11:41+00:00"
-  },
-  {
-   "outlet": "FT",
-   "title": "Warren Buffett, America’s legendary investor, dies at 96",
-   "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-   "search": false,
-   "published": "2026-12-02T11:11+00:00"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Where to Invest $10,000: Silver, Bonds and Basic Semiconductors",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zY2IwaHBzeW5DU3FVYll6U1JFck5pZGJKMVBRbGFLZWVyd0FWNm5uekMtelF5N0VPLUdwMU9Va25UbEQwQUFtRDJ3RTR1UWhmSTBJTTFENXNlMHlYa0pXckllZDg2RVJySW5GekJR?oc=5",
-   "search": true,
-   "published": "2026-12-02T11:00+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
-   "search": true,
-   "published": "2026-12-02T10:54+00:00"
-  },
-  {
-   "outlet": "Reuters",
-   "title": "Belarus says no request from Ukraine for grain transit",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlFZRF8zeWYwZnpmOFEzZWU1NDBwTS15NEFXeUhyMVFlSTVTVlpkcnZGSndIV2ZzeTIxOThRb3FPZEJZS0htNlFraDhHVVA5MEF4LXU1VjZ1Z290N0NLZmZQSnRjMXNaTjZSX3lVWk1KbjJVMTZ2c3hMUnNRTzUyQkJVWm1fYlhJRzZHdHh3RW5JZEhMbVdBRDBHUkI1NVVUVVBuYS1Xa095b0pzWDRwaWNIN2loZnJVa3FWdjZoc2pXSjRWM19z?oc=5",
-   "search": true,
-   "published": "2026-12-02T10:53+00:00"
-  },
-  {
-   "outlet": "CMVM",
-   "title": "CMVM alarga comparador de instrumentos financeiros a fundos mobiliários e imobiliários",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmZoQ3N3aTJ2TWZ4aHZQZ1JzVmFDM09jQUQzd0FUekJianhPWlB2UG1aVzlGQ0tqSXFtNHBsc1RlSDY0TG5SNUJkczkycUoyclZKS29pMm9CQllhTW1wd0t0eVJxZTBGeVZBd01FQzZIc2FZWUsyVTBhTEpsVTg5TWtNRUZMcEtxbERFLU9GSmJXVndUVVdTY0JaTDFRUHNVY3JyVklUVHVDd1RqVUtwN2g5d1pBcERLOTFvekZmOENNaFA0WVh3?oc=5",
-   "search": true,
-   "published": "2026-12-02T10:40+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Ter filhos é uma ameaça para chegar ao topo na carreira?",
-   "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPQ01aS0RELTRfMktYckF4NnpFdm0wVGpQVFJsR00xWWp2UkFQeHlsbWUyMEpwNzZEaGJDaGJTTUJTYWRMYklPbGRfcWRTcWFiUlJ5NlBVb3hGbjZjUWtuaW1iZm9lY2NFeVhORnFOd2M4X1VTV2ZnM3d5OTA3em9hVzBHZTR1dDdoUk9MX2RVZ2RZcXR1eU9XdVJNY3JXb2o0OUFDNnNFNV9YdkRickpqQVkzOHdfSXlTeW56TnRseF8zQ19lOWU2U29SNzRKNHdvWDdldTI4czhONUlLcnE5VU10cHppWXhrTXNrTFJlTXhaYmNZWnZybHl0V291MXl4UVA2ME1kSFJMbHk2VFlyX21oaHIwSWIyN1hOdGo3SE5QNV94blRiRlpJbVh6MG9QWEo2WGNpaWdEdkJUOHR5VWllYXRzNDdzMVBlUjhha3QzeVc3VjFjaHA2clVmb0xUSjlEWlZIcDBZbE1qSmxRQ082a0pUdDhxNTk2aFY0VDZ1Um9SZ1VXV3dpLVl2Ql9zeUFTS3hqZDlBZkUtMGtwY2s3dUo?oc=5",
-   "search": true,
-   "published": "2026-12-02T10:00+00:00"
-  },
-  {
-   "outlet": "WSJ",
-   "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
-   "search": true,
-   "published": "2026-12-02T09:56+00:00"
-  },
-  {
-   "outlet": "CNBC Economia",
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "search": false,
-   "published": "2026-12-02T09:18+00:00"
-  },
-  {
-   "outlet": "SRB",
-   "title": "Keynote speech by SRB Chair, Dominique Laboureix at the FSB-FSI 2026 Resolution Conference \"Ready for crisis: Are we the cranes of today? Turning resolution frameworks into effective action\"",
-   "url": "https://www.srb.europa.eu/en/content/keynote-speech-srb-chair-dominique-laboureix-fsb-fsi-2026-resolution-conference-ready",
-   "search": false,
-   "published": "2026-12-02T09:07+00:00"
-  },
-  {
-   "outlet": "BCE",
-   "title": "ECB publishes new digital euro progress report",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "search": false,
-   "published": "2026-12-02T09:00+00:00"
-  },
-  {
-   "outlet": "BCE",
-   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "search": false,
-   "published": "2026-12-02T08:40+00:00"
-  },
-  {
-   "outlet": "CNBC Economia",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "search": false,
-   "published": "2026-12-02T08:28+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "Do Orçamento à Concertação Social: eis a agenda desta quarta-feira",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR19sbVM4cTRBbWRjeWY3ZkdUU2JRaTF4QzRnRE1sbnBucHc3WXV5MDN3S2ZjTVp6WURBLUJiNHhxUm9NWWEzbVRoQ0szLVBvTElyNGhnLXBjRDRMRDQyWkJhdkxUZnZJcVl5Y2t5cVdFYVlWTi1IcWhlZXg2VldVMDN5WlpDc0tfTzMzQ29JZ0dVWGc2d2hhNkh5M2g4RGxMUTdRbGtkdVJTTkkwaEFTSGtQSnpBM3BwOW0zWmJFNng5Rm5XNWtoWmpUZHp4U0Vx?oc=5",
-   "search": true,
-   "published": "2026-12-02T08:00+00:00"
-  },
-  {
-   "outlet": "Reuters Morning Bid",
-   "title": "Morning Bid: In memory of the Oracle",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNllPTlVaMlkwOXMwaFhfcXg0QnhsU1NBZk9DbFdwbXdMRUtFX3NSUWFYeDhOQWVvMW9RaXFnYlQzS2d3WnpvQ2NWRktWOUx3eGpwaFRSX1ROYzQ0VGNKbjVOa2ktUHlJaW9OVDYxdmZDZUJucGxSU0VyU2Z3RXlTX1gwcllGSHlQUFQtV3NYMkpvQ1hDdDFuLU9tNFlUX25pXzNJRldZU3o?oc=5",
-   "search": true,
-   "published": "2026-12-02T07:16+00:00"
-  },
-  {
-   "outlet": "Expresso",
-   "title": "“O caminho que fiz é o contrário ao que seria expectável pela minha pertença de classe”",
-   "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOeEsyN29QOHRBWXd0S3FGQmV4Z3N3WUk5b2VMZlVhMEtiT1Rrb1pjSmtEYldFdEdyRS00T25YQml2ZzF6TENhbnJKWU05WTRqMVZDNW1XbGtaYWIwN190N2x5WGh6dXlsNWRITmZMMS1nYWpHMm5jdmZFZEM4eUtYTTVYVW1hR3ZaazJOaFRaWHY1d2ZvOTZlbmgwVmVSa1d5eGpVTnFoQzdmYW9XTHhFRmNrcVJpTkZDVFpNY056bU1kc0tKSHpIRTlIekJya24weGJ2M0diVUo4bDJ1d0pXOHNGZjJmSzdyVFQyZ0FTeG1vV1RJclZvcmJsU2tVNi1tSGhfN1pGTnNBaTB2Z3JCNHVhXzhVVFF2eTJQdklBSFl5TFdzZkdfNjZSd1UxbXNsR1dQYTk3S0dkSHc4VVBqaW9XMTBxdjIwQ0E4NWZ6eVZHQllXSU1qaVUwdGNuTmhXZ3ZtTU1DcVdoZXBZMnVVZUoxVlpsdXFmX0ZuRmFOZ2xFMnVpLWtEdGRBaXU1cDhlekc2TmFoY1lhdFFCLU0wUUlwVUZvRVBWOGhlLVplaHpkb0hxOHRsZ2Z6ZlZnVFNqNXFVbUhuZ2dLdXVQR3dlUE1BWVptUXk0MHM5eWxR?oc=5",
-   "search": true,
-   "published": "2026-12-02T07:15+00:00"
   }
  ],
- "failed": [
-  {
-   "feed": "PSI e cotadas PT",
-   "reason": "HTTP 429"
-  }
- ],
- "quiet": []
+ "failed": [],
+ "quiet": [
+  "CNBC Economia",
+  "BCE"
+ ]
 }
