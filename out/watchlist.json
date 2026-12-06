@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:40+00:00",
+ "generated_at": "2026-12-06T06:41+00:00",
  "reference": {
   "close": "2026-12-04",
   "prev": "2026-12-03"
@@ -178,12 +178,12 @@
    "reason": "",
    "used": "cnbc:DE10Y-DE",
    "close_date": "2026-12-04",
-   "prev_date": "2026-12-03",
+   "prev_date": "2026-12-02",
    "level": 3.2257,
-   "change": -6.570000000000009,
+   "change": -8.580000000000032,
    "level_fmt": "3,23%",
-   "change_fmt": "−6,6 pb",
-   "streak": -3
+   "change_fmt": "−8,6 pb",
+   "streak": -2
   },
   {
    "group": "Taxas",
@@ -198,7 +198,7 @@
    "change": -8.119999999999994,
    "level_fmt": "3,64%",
    "change_fmt": "−8,1 pb",
-   "streak": -2
+   "streak": -1
   },
   {
    "group": "Taxas",
@@ -208,12 +208,12 @@
    "reason": "",
    "used": "spread:PT10Y-PT/DE10Y-DE",
    "close_date": "2026-12-04",
-   "prev_date": "2026-12-03",
+   "prev_date": "2026-12-02",
    "level": 40.96000000000002,
-   "change": -1.549999999999983,
+   "change": 2.430000000000021,
    "level_fmt": "41 pb",
-   "change_fmt": "−1,5 pb",
-   "streak": -1
+   "change_fmt": "+2,4 pb",
+   "streak": 1
   },
   {
    "group": "Taxas",
@@ -223,12 +223,12 @@
    "reason": "",
    "used": "spread:IT10Y-IT/DE10Y-DE",
    "close_date": "2026-12-04",
-   "prev_date": "2026-12-03",
+   "prev_date": "2026-12-02",
    "level": 100.99999999999997,
-   "change": -1.7000000000000028,
+   "change": 1.0199999999999676,
    "level_fmt": "101 pb",
-   "change_fmt": "−1,7 pb",
-   "streak": -1
+   "change_fmt": "+1,0 pb",
+   "streak": 1
   },
   {
    "group": "Crédito",
@@ -396,11 +396,11 @@
    "used": "yahoo:SI=F",
    "close_date": "2026-12-04",
    "prev_date": "2026-12-03",
-   "level": 45.68299865722656,
-   "change": -0.5291121313871994,
-   "level_fmt": "45,68",
-   "change_fmt": "−0,5%",
-   "streak": -1
+   "level": 46.12300109863281,
+   "change": 0.4289561828107802,
+   "level_fmt": "46,12",
+   "change_fmt": "+0,4%",
+   "streak": 3
   },
   {
    "group": "Mat.-primas",
@@ -411,11 +411,11 @@
    "used": "yahoo:HG=F",
    "close_date": "2026-12-04",
    "prev_date": "2026-12-03",
-   "level": 5.578000068664551,
-   "change": -0.7119964691303493,
-   "level_fmt": "5,578",
-   "change_fmt": "−0,7%",
-   "streak": -1
+   "level": 5.6554999351501465,
+   "change": 0.667495628851289,
+   "level_fmt": "5,655",
+   "change_fmt": "+0,7%",
+   "streak": 4
   },
   {
    "group": "Mat.-primas",
@@ -663,11 +663,11 @@
    "unit": "px",
    "status": "ok",
    "reason": "",
-   "used": "cnbc:BCP-PT",
+   "used": "yahoo:BCP.LS",
    "close_date": "2026-12-04",
    "prev_date": "2026-12-03",
    "level": 1.0625,
-   "change": -2.028584601198713,
+   "change": -2.028580552012127,
    "level_fmt": "1,062",
    "change_fmt": "−2,0%",
    "streak": -2
