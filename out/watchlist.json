@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:40+00:00",
+ "generated_at": "2026-12-13T06:40+00:00",
  "reference": {
   "close": "2026-12-11",
   "prev": "2026-12-10"
@@ -183,7 +183,7 @@
    "change": -2.450000000000019,
    "level_fmt": "3,12%",
    "change_fmt": "−2,5 pb",
-   "streak": -2
+   "streak": -6
   },
   {
    "group": "Taxas",
@@ -198,7 +198,7 @@
    "change": -1.499999999999968,
    "level_fmt": "3,55%",
    "change_fmt": "−1,5 pb",
-   "streak": -5
+   "streak": -7
   },
   {
    "group": "Taxas",
@@ -351,10 +351,10 @@
    "used": "yahoo:BZ=F",
    "close_date": "2026-12-11",
    "prev_date": "2026-12-10",
-   "level": 84.7699966430664,
-   "change": -5.999116925927616,
-   "level_fmt": "84,77",
-   "change_fmt": "−6,0%",
+   "level": 83.04000091552734,
+   "change": -7.917497633051839,
+   "level_fmt": "83,04",
+   "change_fmt": "−7,9%",
    "streak": -1
   },
   {
@@ -396,10 +396,10 @@
    "used": "yahoo:SI=F",
    "close_date": "2026-12-11",
    "prev_date": "2026-12-10",
-   "level": 43.29199981689453,
-   "change": -1.3917045822244845,
-   "level_fmt": "43,29",
-   "change_fmt": "−1,4%",
+   "level": 43.68199920654297,
+   "change": -0.503383987429562,
+   "level_fmt": "43,68",
+   "change_fmt": "−0,5%",
    "streak": -2
   },
   {
@@ -411,10 +411,10 @@
    "used": "yahoo:HG=F",
    "close_date": "2026-12-11",
    "prev_date": "2026-12-10",
-   "level": 5.388999938964844,
-   "change": -1.570775655995127,
-   "level_fmt": "5,389",
-   "change_fmt": "−1,6%",
+   "level": 5.464000225067139,
+   "change": -0.20090739282246917,
+   "level_fmt": "5,464",
+   "change_fmt": "−0,2%",
    "streak": -2
   },
   {
@@ -663,12 +663,12 @@
    "unit": "px",
    "status": "ok",
    "reason": "",
-   "used": "cnbc:BCP-PT",
+   "used": "yahoo:BCP.LS",
    "close_date": "2026-12-11",
    "prev_date": "2026-12-10",
-   "level": 1.0525,
-   "change": -2.4559777571825703,
-   "level_fmt": "1,052",
+   "level": 1.0525000095367432,
+   "change": -2.4559765284752233,
+   "level_fmt": "1,053",
    "change_fmt": "−2,5%",
    "streak": -2
   },
