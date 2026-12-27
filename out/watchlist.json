@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:40+00:00",
+ "generated_at": "2026-12-27T06:40+00:00",
  "reference": {
   "close": "2026-12-24",
   "prev": "2026-12-23"
@@ -351,11 +351,11 @@
    "used": "yahoo:BZ=F",
    "close_date": "2026-12-24",
    "prev_date": "2026-12-23",
-   "level": 90.80000305175781,
-   "change": 0.16547327452176575,
-   "level_fmt": "90,80",
-   "change_fmt": "+0,2%",
-   "streak": 1
+   "level": 87.94000244140625,
+   "change": -2.989519072097313,
+   "level_fmt": "87,94",
+   "change_fmt": "−3,0%",
+   "streak": -2
   },
   {
    "group": "Mat.-primas",
@@ -366,10 +366,10 @@
    "used": "yahoo:CL=F",
    "close_date": "2026-12-24",
    "prev_date": "2026-12-23",
-   "level": 80.93000030517578,
-   "change": -0.4428596460783085,
-   "level_fmt": "80,93",
-   "change_fmt": "−0,4%",
+   "level": 80.62999725341797,
+   "change": -0.8119124796113875,
+   "level_fmt": "80,63",
+   "change_fmt": "−0,8%",
    "streak": -2
   },
   {
@@ -396,10 +396,10 @@
    "used": "yahoo:SI=F",
    "close_date": "2026-12-24",
    "prev_date": "2026-12-23",
-   "level": 42.42399978637695,
-   "change": 2.3226677727120837,
-   "level_fmt": "42,42",
-   "change_fmt": "+2,3%",
+   "level": 42.75299835205078,
+   "change": 3.1161811402081963,
+   "level_fmt": "42,75",
+   "change_fmt": "+3,1%",
    "streak": 2
   },
   {
@@ -411,10 +411,10 @@
    "used": "yahoo:HG=F",
    "close_date": "2026-12-24",
    "prev_date": "2026-12-23",
-   "level": 5.454999923706055,
-   "change": 0.8131611643569014,
-   "level_fmt": "5,455",
-   "change_fmt": "+0,8%",
+   "level": 5.513500213623047,
+   "change": 1.8942975966295794,
+   "level_fmt": "5,514",
+   "change_fmt": "+1,9%",
    "streak": 2
   },
   {
