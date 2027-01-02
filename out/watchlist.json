@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:40+00:00",
+ "generated_at": "2027-01-02T06:40+00:00",
  "reference": {
   "close": "2026-12-31",
   "prev": "2026-12-30"
@@ -192,13 +192,13 @@
    "status": "ok",
    "reason": "",
    "used": "cnbc:PT10Y-PT",
-   "close_date": "2026-12-31",
-   "prev_date": "2026-12-28",
+   "close_date": "2027-01-01",
+   "prev_date": "2026-12-31",
    "level": 3.7363,
-   "change": 3.3399999999999874,
+   "change": 0.0,
    "level_fmt": "3,74%",
-   "change_fmt": "+3,3 pb",
-   "streak": 1
+   "change_fmt": "0,0 pb",
+   "streak": 0
   },
   {
    "group": "Taxas",
@@ -304,13 +304,13 @@
    "status": "ok",
    "reason": "",
    "used": "cnbc:CNH=",
-   "close_date": "2026-12-31",
-   "prev_date": "2026-12-30",
-   "level": 6.6689,
-   "change": 0.10958328329531142,
-   "level_fmt": "6,6689",
-   "change_fmt": "+0,11%",
-   "streak": 1
+   "close_date": "2027-01-01",
+   "prev_date": "2026-12-31",
+   "level": 6.6681,
+   "change": -0.011995981346246687,
+   "level_fmt": "6,6681",
+   "change_fmt": "−0,01%",
+   "streak": -1
   },
   {
    "group": "Volatilidade",
@@ -663,11 +663,11 @@
    "unit": "px",
    "status": "ok",
    "reason": "",
-   "used": "cnbc:BCP-PT",
+   "used": "yahoo:BCP.LS",
    "close_date": "2026-12-31",
    "prev_date": "2026-12-30",
-   "level": 1.096,
-   "change": 0.1828153564899404,
+   "level": 1.0959999561309814,
+   "change": 0.18281300584266358,
    "level_fmt": "1,096",
    "change_fmt": "+0,2%",
    "streak": 1
